@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://ajaywagh.com/sitemap.xml
+Sitemap: https://ajaywagh.com/image-sitemap.xml
