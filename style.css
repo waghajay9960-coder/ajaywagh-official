@@ -501,3 +501,162 @@ form button[type=submit]:not(.small),form .btn.gold{background:var(--aw-navy)!im
  #main caption{text-align:left;font:600 13px/1.4 var(--aw-sans);color:var(--ink);padding-bottom:10px}
 }
 @media screen and (min-width:641px){#main .grid.four p,#main .grid:not(.two) .card p,#main .grid.four li,#main .metric p{text-align:left}}
+
+
+/* =====================================================================
+   EDITION 04 — modern executive layout: rounded navy panels, soft cards,
+   photo-led cover, pill buttons. Same palette: navy #0B1F3A, gold #C8A464.
+   ===================================================================== */
+@media screen{
+:root{--r-xl:28px;--r-lg:22px;--r-md:16px;--r-sm:12px;--soft:#F3F6FA;--edge:#E4E9F0;--lift:0 1px 2px rgba(11,31,58,.05),0 10px 30px -12px rgba(11,31,58,.16)}
+body{background:#fff}
+h1,h2,h3{font-family:var(--aw-sans);font-weight:600;letter-spacing:-.028em}
+h1{line-height:1.08}h2{line-height:1.12;font-size:clamp(1.8rem,2.9vw,2.6rem)}h3{letter-spacing:-.015em}
+h1 em,h2 em{font-family:var(--aw-serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.eyebrow{font-size:12px;letter-spacing:.12em;gap:10px}
+.eyebrow:before{content:'';width:8px;height:8px;background:currentColor;transform:rotate(45deg);border-radius:1px}
+/* Buttons */
+.btn,button{border-radius:999px;padding:11px 22px}
+.small,.btn.small{border-radius:999px}
+.navtools .btn,.navtools button{border-radius:999px}
+.navtools .cv-btn,.btn.cv-btn{border-radius:999px;padding:0 18px}
+.linktext{border-bottom-width:2px}
+.chat-launch{border-radius:999px}
+input,select,textarea{border-radius:var(--r-sm)}
+/* Panels: the cover, inner openings, impact and footer share one rounded navy surface. */
+.hero.dark.journal-hero,.article-header.dark,.journal-impact{background:transparent!important;padding:14px 0 0!important;overflow:visible}
+.journal-hero>.wrap,.article-header.dark>.wrap,.journal-impact>.wrap{position:relative;overflow:hidden;width:min(1400px,calc(100% - 28px));border-radius:var(--r-xl);background:radial-gradient(120% 140% at 88% 8%,#1D4470 0%,#0F2A4D 38%,#0B1F3A 70%,#091A31 100%);padding:64px max(48px,calc((min(1400px,100vw - 28px) - 1200px)/2)) 0}
+.article-header.dark>.wrap{padding-bottom:56px}
+.journal-impact{padding:28px 0 0!important}
+.journal-impact>.wrap{padding-top:64px;padding-bottom:64px}
+.article-header.dark:after{display:none}
+.article-header.dark>.wrap:after{content:'AW';position:absolute;right:-.02em;bottom:-.28em;font:300 clamp(9rem,18vw,16rem)/1 var(--aw-serif);letter-spacing:-.06em;color:rgba(200,164,100,.07);pointer-events:none}
+.journal-hero h1{font-family:var(--aw-sans);font-weight:600;font-size:clamp(2.7rem,4.9vw,4.1rem);letter-spacing:-.035em;line-height:1.04}
+.journal-hero h1 em{font-size:1.06em}
+/* Portrait: rounded, blended, with two floating badges built from existing facts. */
+.journal-hero .hero-grid{align-items:end}
+.journal-hero .art.media-portrait{position:relative;align-self:end}
+.journal-hero .executive-portrait{outline:0;border-radius:var(--r-lg);aspect-ratio:4/5;max-height:560px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.journal-hero .art.media-portrait:after{content:'';position:absolute;left:0;right:0;bottom:0;height:42%;border-radius:0 0 var(--r-lg) var(--r-lg);background:linear-gradient(to top,rgba(9,26,49,.78),rgba(9,26,49,0));pointer-events:none}
+.journal-hero .portrait-label{position:absolute;left:22px;right:22px;bottom:18px;z-index:2;border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:2px;font:600 15px/1.3 var(--aw-sans);letter-spacing:0;text-transform:none;color:#fff}
+.journal-hero .portrait-label span{font:400 12.5px/1.4 var(--aw-sans);color:#D5DEE9;letter-spacing:0}
+.hero-badge{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:var(--r-md);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;font:500 13px/1.3 var(--aw-sans);box-shadow:0 12px 30px -12px rgba(0,0,0,.5)}
+.hero-badge .ic{width:18px;height:18px;color:var(--aw-gold)}
+.hero-badge b{font:600 26px/1 var(--aw-sans);letter-spacing:-.03em;color:#fff}
+.hero-badge.hb-years{left:-34px;top:38%;flex-direction:column;align-items:flex-start;gap:4px;padding:14px 18px}
+.hero-badge.hb-years span{color:#D5DEE9;font-size:12px}
+.hero-badge.hb-cred{right:16px;top:16px}
+/* Metrics as glass tiles */
+.journal-hero .metricgrid{border:0!important;margin:48px 0 0;padding:0 0 48px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;background:transparent}
+.journal-hero .metric,.journal-hero .metric:first-child{border:1px solid rgba(255,255,255,.12)!important;border-radius:var(--r-md);background:rgba(255,255,255,.05);padding:22px 22px 24px!important}
+.journal-hero .metric b{font:600 clamp(1.9rem,3vw,2.6rem)/1 var(--aw-sans);letter-spacing:-.035em}
+.journal-hero .metric small{text-transform:none;letter-spacing:0;font:400 13px/1.45 var(--aw-sans);color:#C7D2DF}
+.cred-strip{border:1px solid rgba(255,255,255,.12)!important;border-radius:var(--r-md);background:rgba(255,255,255,.04);overflow:hidden}
+.cred-strip li{border-color:rgba(255,255,255,.1)!important;padding-left:16px!important}
+.cred-strip a{letter-spacing:.06em}
+/* Generic cards */
+.card{border:1px solid var(--edge);border-radius:var(--r-lg);background:#fff;padding:28px}
+.card.link:hover,.card:hover{border-color:#CBD5E2}
+.section.compact .card,.grid .card{box-shadow:none}
+/* Selected work: each case a rounded card */
+.journal-work .grid.two,.journal-route-projects #results{gap:18px!important}
+.journal-work .grid.two .card,.journal-work .grid.two .card:first-child,.journal-work .grid.two .card:last-child:nth-child(even),.journal-route-projects #results .card{border:1px solid var(--edge)!important;border-radius:var(--r-xl);padding:32px 32px!important;background:#fff;box-shadow:var(--lift);transition:transform .25s,box-shadow .25s}
+.journal-work .grid.two .card:hover,.journal-route-projects #results .card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(11,31,58,.05),0 24px 44px -18px rgba(11,31,58,.28)}
+.journal-work .grid.two .card:before,.journal-route-projects #results .card:before{width:48px;height:48px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font:600 15px/1 var(--aw-sans)!important;color:var(--aw-navy)!important;align-self:start}
+.project-art{border-radius:var(--r-md);overflow:hidden}
+.journal-work h3,.journal-route-projects #results .card h3{font-family:var(--aw-sans)!important;font-weight:600!important;letter-spacing:-.025em!important}
+/* Recognition */
+.journal-recognition{background:var(--soft)}
+.journal-recognition .media-feature img{border-radius:var(--r-lg)}
+.journal-recognition .media-feature>div{border-left:0;padding-left:0}
+/* Audience switcher */
+.journal-audience .audience>.card{background:var(--soft);border:0;border-radius:var(--r-xl);padding:36px}
+.journal-audience .tabs{gap:8px}
+.journal-audience .tabs button{border-radius:999px;border:1px solid var(--edge);padding:10px 18px;width:auto}
+.journal-audience .tabs button.selected{background:var(--aw-navy);color:#fff;border-color:var(--aw-navy)}
+.journal-audience h3{font-family:var(--aw-sans)!important;font-weight:600!important;font-size:1.6rem!important;letter-spacing:-.025em}
+/* Next steps: icon tiles; the focused one turns navy */
+.journal-next .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.journal-next .bento .card{background:var(--soft);border:0;border-radius:var(--r-lg);padding:28px;transition:background-color .25s,color .25s}
+.journal-next .bento .card .bento-no{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#fff;color:var(--aw-navy);font:600 14px/1 var(--aw-sans);margin-bottom:22px}
+.journal-next .bento .card .bento-no .ic{width:20px;height:20px}
+.journal-next .bento .card:hover,.journal-next .bento .card:focus-within{background:var(--aw-navy);color:#fff}
+.journal-next .bento .card:hover p,.journal-next .bento .card:focus-within p{color:#C7D2DF}
+.journal-next .bento .card:hover .linktext,.journal-next .bento .card:focus-within .linktext{color:#fff;border-color:var(--aw-gold)}
+.journal-next .bento .card:hover .bento-no{background:rgba(255,255,255,.1);color:var(--aw-gold)}
+/* Feature + insights */
+.journal-feature .editorial-image,.editorial-card .editorial-image,.editorial-image{border-radius:var(--r-md)}
+.editorial-card{border-radius:var(--r-xl)!important;padding:14px 14px 24px!important;background:#fff!important;border:1px solid var(--edge)!important}
+.editorial-card>*:not(.editorial-image){margin-left:10px;margin-right:10px}
+.editorial-card h3{font-size:1.28rem!important;line-height:1.3}
+/* CTA band */
+.journal-contact .banner{background:radial-gradient(120% 160% at 90% 0%,#1D4470 0%,#0B1F3A 60%)!important;border:0!important;border-radius:var(--r-xl);padding:48px 52px!important;color:#fff}
+.journal-contact .banner h3{color:#fff;font-size:clamp(1.6rem,2.6vw,2.2rem);font-weight:600}
+.journal-contact .banner p{color:#C7D2DF}
+.journal-contact .banner .eyebrow{color:var(--aw-gold)}
+.journal-contact .banner .btn.gold{background:var(--aw-gold)!important;border-color:var(--aw-gold)!important;color:var(--aw-navy)!important}
+/* About, testimonials, career, credentials */
+.testimonial{border-radius:var(--r-xl)!important;background:var(--soft)!important;border:0!important;padding:32px!important;position:relative}
+.testimonial:before{content:'\201C';display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--aw-navy);color:var(--aw-gold);font:400 34px/1 var(--aw-serif);margin-bottom:18px;padding-top:12px}
+.testimonial figcaption{border-top-color:var(--edge)}
+.career-card{border-radius:var(--r-lg)!important}
+.credential-card{border-radius:var(--r-xl)!important;padding:16px 16px 26px!important}
+.credential-card>*:not(.certificate-thumb-button):not(img){margin-left:8px;margin-right:8px}
+.credential-card .certificate-thumb-button img,.credential-card img{border-radius:var(--r-md)}
+.credential-summary>div{background:var(--soft);border-radius:var(--r-lg);border:0!important;padding:22px 24px!important}
+.credential-summary{display:grid!important;grid-template-columns:repeat(3,1fr);gap:14px;border:0!important}
+.credential-controls{border:0!important;background:var(--soft)!important;border-radius:var(--r-lg)!important;padding:20px 22px!important}
+.notice{border-radius:var(--r-md);border-left:0!important;background:var(--soft)!important}
+.arch-figure{border-top:0;padding:24px;background:#fff;border:1px solid var(--edge);border-radius:var(--r-xl);box-shadow:var(--lift)}
+.arch-figure figcaption{padding:0 6px}
+.at-a-glance{border-radius:var(--r-xl)!important}
+.grid.two>.card.dark{border-radius:var(--r-xl)!important;border-top:0!important;background:radial-gradient(120% 140% at 90% 0%,#1D4470 0%,#0B1F3A 62%)!important}
+.grid.two>.card.dark>.mono{border-radius:14px!important}
+.grid.two>.card.dark .qr{border-radius:var(--r-md)}
+/* Footer as the closing panel */
+.footer{background:transparent;padding:28px 0 14px;overflow:visible}
+.footer:after{display:none}
+.footer>.wrap{width:min(1400px,calc(100% - 28px));background:#0B1F3A;border-radius:var(--r-xl);padding:64px max(48px,calc((min(1400px,100vw - 28px) - 1200px)/2)) 30px;position:relative;overflow:hidden}
+.footer>.wrap:after{content:'AW';position:absolute;right:3%;top:-.12em;font:300 clamp(10rem,20vw,18rem)/1 var(--aw-serif);letter-spacing:-.06em;color:rgba(200,164,100,.06);pointer-events:none}
+.footer-brand .aw-mark{border-radius:10px}
+.brand .aw-mark{border-radius:10px}
+.footer-statement{font-family:var(--aw-sans);font-weight:600;letter-spacing:-.02em;font-size:1.4rem}
+}
+@media screen and (max-width:1100px){.journal-next .bento{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-badge.hb-years{left:-14px}}
+@media screen and (max-width:900px){.journal-hero .metricgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media screen and (max-width:640px){
+ .journal-hero>.wrap,.article-header.dark>.wrap,.journal-impact>.wrap,.footer>.wrap{width:calc(100% - 16px);border-radius:22px;padding-left:20px;padding-right:20px}
+ .journal-hero>.wrap{padding-top:34px}
+ .article-header.dark>.wrap{padding-top:34px;padding-bottom:36px}
+ .journal-impact>.wrap{padding-top:40px;padding-bottom:40px}
+ .footer>.wrap{padding-top:44px}
+ .journal-hero .metricgrid{gap:10px;padding-bottom:22px;margin-top:28px}
+ .journal-hero .metric,.journal-hero .metric:first-child{padding:16px!important}
+ .journal-hero .metric b{font-size:1.7rem}
+ .hero-badge{display:none}
+ .journal-hero .art.media-portrait:after{display:none}
+ .journal-hero .executive-portrait{border-radius:16px;box-shadow:none}
+ .journal-hero .portrait-label{display:none}
+ .journal-work .grid.two .card,.journal-work .grid.two .card:first-child,.journal-work .grid.two .card:last-child:nth-child(even),.journal-route-projects #results .card{padding:22px 18px!important;border-radius:22px}
+ .journal-work .grid.two .card:before,.journal-route-projects #results .card:before{width:38px;height:38px;border-radius:11px;font-size:13px!important}
+ .journal-next .bento{grid-template-columns:1fr}
+ .journal-contact .banner{padding:32px 22px!important;border-radius:22px}
+ .journal-contact .banner .row{flex-direction:column;align-items:flex-start;gap:18px}
+ .credential-summary{grid-template-columns:1fr}
+ .card{padding:22px}
+ .arch-figure{padding:14px;border-radius:20px}
+}
+/* R3 fix: badge icon must not inherit portrait svg sizing */
+.art.media-portrait .hero-badge svg.ic{width:18px!important;height:18px!important;flex:0 0 18px;position:static!important;inset:auto!important;max-width:none}
+.hero-badge.hb-cred{white-space:nowrap;max-width:calc(100% - 32px)}
+@media screen and (min-width:641px){#main .bento p,#main .card p,#main .editorial-card p,#main .grid p,#main .audience p{text-align:left;hyphens:manual}}
+#main .editorial-card h3,#main .card.link h3{font-family:var(--aw-sans);font-weight:600;letter-spacing:-.01em}
+/* R3: hero sketch on project pages in the navy/white palette */
+.article-header .hero-grid svg{border-radius:var(--r-md,14px);overflow:hidden;box-shadow:0 20px 40px -20px rgba(0,0,0,.55)}
+.article-header .hero-grid svg [fill="#e5e6d7"]{fill:#F3F6F8}
+.article-header .hero-grid svg [fill="#f3efe5"]{fill:#FFFFFF}
+.article-header .hero-grid svg [stroke="#adb4a3"]{stroke:#C5CCD6}
+.article-header .hero-grid svg [stroke="#354638"]{stroke:#0B1F3A}
+.article-header .hero-grid svg [fill="#354638"]{fill:#0B1F3A}
+.article-header .hero-grid svg [fill="#a33d29"]{fill:#C8A464}.article-header .hero-grid svg [stroke="#a33d29"]{stroke:#C8A464}
+.article-header .hero-grid svg text{font-family:var(--aw-sans)}
