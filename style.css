@@ -660,3 +660,6 @@ input,select,textarea{border-radius:var(--r-sm)}
 .article-header .hero-grid svg [fill="#354638"]{fill:#113428}
 .article-header .hero-grid svg [fill="#a33d29"]{fill:#C8A464}.article-header .hero-grid svg [stroke="#a33d29"]{stroke:#C8A464}
 .article-header .hero-grid svg text{font-family:var(--aw-sans)}
+/* Accessibility fixes after the forest green redesign: footer CV button contrast, focusable scrollable diagrams */
+.footer .footer-brand a.cv-btn,.footer .footer-brand a.cv-btn span{color:var(--aw-navy)!important}
+.arch-figure:focus-visible{outline:3px solid var(--aw-gold);outline-offset:4px}

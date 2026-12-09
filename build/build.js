@@ -167,6 +167,16 @@ function xml(s) { return esc(s).replace(/'/g, '&apos;') }
     meta.close();
     process.stdout.write('.');
   }
+  // Downloadable documents listed in the sitemap (R-067): lastmod follows the file's content hash.
+  for (const doc of ['documents/ajay-wagh-cv-project-director-delivery-head.pdf']) {
+    const fp = path.join(ROOT, doc);
+    if (!fs.existsSync(fp)) continue;
+    const h = crypto.createHash('sha256').update(fs.readFileSync(fp)).digest('hex');
+    const prev = priorText['/' + doc];
+    const lastmod = prev && prev.hash === h ? prev.lastmod : (process.env.BUILD_DATE || new Date().toISOString().slice(0, 10));
+    hashes['/' + doc] = { hash: h, lastmod };
+    sm.push(`<url><loc>${BASE}/${doc}</loc><lastmod>${lastmod}</lastmod></url>`);
+  }
   fs.writeFileSync(path.join(__dirname, 'content-hashes.json'), JSON.stringify(hashes, null, 1) + '\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sm.join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(ROOT, 'image-sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${img.join('\n')}\n</urlset>\n`);

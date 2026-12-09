@@ -45,7 +45,7 @@ for (const [t, r] of Object.entries(descs)) check(`unique description (${r[0]})`
 const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
 const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/g)];
 check('sitemap has lastmod on every URL', locs.length === (sm.match(/<loc>/g) || []).length, String(locs.length));
-for (const [, loc] of locs) { const p = loc.slice(BASE.length); const f = path.join(ROOT, p, 'index.html'); const ok = fs.existsSync(f) && !/noindex/.test(fs.readFileSync(f, 'utf8').match(/<meta name="robots" content="([^"]+)"/)?.[1] || ''); check(`sitemap URL is an indexable page: ${p}`, ok); }
+for (const [, loc] of locs) { const p = loc.slice(BASE.length); if (/\.pdf$/.test(p)) { check(`sitemap document exists: ${p}`, fs.existsSync(path.join(ROOT, p))); continue; } const f = path.join(ROOT, p, 'index.html'); const ok = fs.existsSync(f) && !/noindex/.test(fs.readFileSync(f, 'utf8').match(/<meta name="robots" content="([^"]+)"/)?.[1] || ''); check(`sitemap URL is an indexable page: ${p}`, ok); }
 const ism = fs.readFileSync(path.join(ROOT, 'image-sitemap.xml'), 'utf8');
 for (const [, u] of ism.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)) check(`image sitemap file exists: ${u}`, exists(u.slice(BASE.length)));
 // robots, llms, feed, domain files

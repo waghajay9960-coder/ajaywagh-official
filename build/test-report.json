@@ -1,7 +1,7 @@
 {
  "root": "/home/claude/repo",
  "pages": 35,
- "checks": 592,
+ "checks": 593,
  "failed": 0,
  "results": [
   {
@@ -2287,7 +2287,7 @@
   {
    "name": "sitemap has lastmod on every URL",
    "ok": true,
-   "detail": "33"
+   "detail": "34"
   },
   {
    "name": "sitemap URL is an indexable page: /",
@@ -2451,6 +2451,11 @@
   },
   {
    "name": "sitemap URL is an indexable page: /resources/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap document exists: /documents/ajay-wagh-cv-project-director-delivery-head.pdf",
    "ok": true,
    "detail": ""
   },
