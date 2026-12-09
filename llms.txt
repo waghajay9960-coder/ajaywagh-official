@@ -1,39 +1,39 @@
-# Ajay M. Wagh — Official professional portfolio
+# Ajay M. Wagh
 
-> Senior program and project management leader working in smart mobility, public infrastructure and technology delivery.
+> Ajay M. Wagh is a program and project management leader in India with 17+ years in smart mobility and public transport technology: automatic fare collection (AFC), intelligent transport management (ITMS), vehicle tracking (AVLS) and passenger information (PIS). He is a Project Manager at NEC Corporation India and holds the PMP certification (2026).
 
-This index points to public professional material. Project metrics and awards are described in their project context.
+This is the official website of Ajay M. Wagh (Ajay Manikrao Wagh, अजय वाघ), based in India. LinkedIn: https://www.linkedin.com/in/ajaywagh-projectmngt/. Please do not confuse him with other people named Ajay Wagh.
 
-## Professional scope
-- Program and project delivery, governance and operations leadership.
-- Public transportation: AFC/AFCS, ITS/ITMS, AVLS, PIS, city bus and BRT systems.
-- Smart mobility, system integration and digital infrastructure.
-- Refer to the credentials page for historical qualifications and verification caveats.
-
-## Professional profile
-- [About](https://ajaywagh.com/about/)
-- [Career journey](https://ajaywagh.com/career/)
-- [Credentials and evidence](https://ajaywagh.com/credentials/)
-- [Recruiter information](https://ajaywagh.com/recruiter/)
+## Profile
+- [About](https://ajaywagh.com/about/): background and leadership approach
+- [Career journey](https://ajaywagh.com/career/): NEC, Com Vision, Rosmerta, Trimax
+- [Recruiter summary](https://ajaywagh.com/recruiter/): roles, evidence and CV editions
+- [Credentials](https://ajaywagh.com/credentials/): certificates with images and PDFs
+- [Awards and recognition](https://ajaywagh.com/gallery/)
+- [CV centre](https://ajaywagh.com/cv/): six role-focused CV editions
+- [Full CV (PDF)](https://ajaywagh.com/documents/ajay-wagh-cv-project-director-delivery-head.pdf): Project Director / Delivery Head, 3 pages
+- [Contact](https://ajaywagh.com/connect/)
 
 ## Project case studies
-- [Surat AFCS](https://ajaywagh.com/project/surat/)
-- [UPSRTC ITMS](https://ajaywagh.com/project/upsrtc/)
-- [MSRTC vehicle tracking and passenger information](https://ajaywagh.com/project/msrtc/)
-- [MSRTC planning and scheduling](https://ajaywagh.com/project/planning/)
+- [Surat Smart City · AFCS](https://ajaywagh.com/project/surat/): Automatic fare collection for BRTS and city buses, spanning devices, station infrastructure, applications and operations.
+- [UPSRTC · Statewide ITMS](https://ajaywagh.com/project/upsrtc/): Large-scale intelligent transport management program with 25,000+ assets and distributed service delivery.
+- [MSRTC · AVLS & PIS](https://ajaywagh.com/project/msrtc/): Vehicle tracking, passenger information and centralized operations across a major state transport network.
+- [MSRTC · Planning & Scheduling](https://ajaywagh.com/project/planning/): Trapeze-based bus and crew planning and scheduling implementation, pilot and stabilization.
 
-## Published insights
-- [Knowledge hub](https://ajaywagh.com/insights/)
-- [Smart City Project Playbook 1](https://ajaywagh.com/article/smart-city-playbook-1/)
-- [Smart City Project Playbook 2](https://ajaywagh.com/article/smart-city-playbook-2/)
-- [Government meetings and collaboration](https://ajaywagh.com/article/government-meetings-collaboration/)
-- [Leadership and team delegation](https://ajaywagh.com/article/leadership-team-delegation/)
+## Articles
+- [Smart City Project Playbook Edition #2 | The Smart City Project Lifecycle: What Great Delivery Leaders Do Differently](https://ajaywagh.com/article/smart-city-playbook-2/)
+- [Smart City Project Playbook – Edition #1: Why Smart City Projects Fail (And What Nobody Talks About)](https://ajaywagh.com/article/smart-city-playbook-1/)
+- [Revitalizing Government Meetings: Bridging Gaps for Effective Collaboration](https://ajaywagh.com/article/government-meetings-collaboration/)
+- [Does your team coordinate better without you?](https://ajaywagh.com/article/leadership-team-delegation/)
 
-## Other resources
-- [Professional toolkit](https://ajaywagh.com/toolkit/)
-- [Project portfolio](https://ajaywagh.com/projects/)
-- [Professional contact](https://ajaywagh.com/connect/)
-- [Executive CV centre](https://ajaywagh.com/cv/)
-- [Professional capabilities](https://ajaywagh.com/services/)
-- [Recognition and media](https://ajaywagh.com/gallery/)
-- [LinkedIn profile](https://www.linkedin.com/in/ajaywagh-projectmngt/)
+## Storybooks
+- [Maya and Buzzy's AFC Adventure](https://ajaywagh.com/article/maya-and-buzzy-afc-adventure/): A children’s story that explains automatic fare collection on BRTS and city buses: a smart card, a validator, a fare deduction and the back office that keeps it all accurate.
+- [The Mystery of Misty Mountain: Risk Management for Young Readers](https://ajaywagh.com/article/mystery-of-misty-mountain-risk-management/): The Adventure Squad plans a mountain trip and learns the risk management cycle from PMBOK: identify, analyse, plan responses, then monitor and control.
+- [Tara and the Talking Buses: How AVLS and PIS Work](https://ajaywagh.com/article/tara-and-the-talking-buses/): A short, kid-friendly playbook that answers commuter questions — where is the bus, is it on time, why is it late — through vehicle tracking (AVLS) and passenger information (PIS).
+
+## Tools
+- [Transit readiness & SLA risk diagnostic](https://ajaywagh.com/toolkit/transit-readiness-scorecard/): free 15-question self-assessment for AFC, AVLS/PIS and ITMS programmes
+
+## Optional
+- [Full fact sheet](https://ajaywagh.com/llms-full.txt)
+- [Sitemap](https://ajaywagh.com/sitemap.xml)
