@@ -14,7 +14,7 @@ const BASE = process.env.BRIEF_BASE || 'http://localhost:8766';
 const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'site-data.js'), 'utf8'))(w); const D = w.AW_SEED;
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const font = f => 'file://' + path.join(ROOT, 'fonts', f);
-const MARK = '<svg viewBox="0 0 48 48" width="34" height="34"><rect width="48" height="48" fill="#0F1C2B"/><text x="24" y="31" text-anchor="middle" font-family="Newsreader" font-size="22" letter-spacing="-1.2" fill="#D8BC8A">AW</text><path d="M12 37h24" stroke="#D8BC8A" stroke-width="1"/></svg>';
+const MARK = '<svg viewBox="0 0 48 48" width="34" height="34"><rect width="48" height="48" fill="#0B1F3A"/><text x="24" y="31" text-anchor="middle" font-family="Newsreader" font-size="22" letter-spacing="-1.2" fill="#C8A464">AW</text><path d="M12 37h24" stroke="#C8A464" stroke-width="1"/></svg>';
 const CSS = `
 @font-face{font-family:Newsreader;src:url(${font('newsreader-latin-wght-normal.woff2')});font-weight:200 800}
 @font-face{font-family:Newsreader;src:url(${font('newsreader-latin-wght-italic.woff2')});font-weight:200 800;font-style:italic}
@@ -28,41 +28,41 @@ const CSS = `
 @font-face{font-family:Mono;src:url(${font('ibm-plex-mono-latin-500-normal.woff2')});font-weight:500}
 @page{size:A4;margin:0}
 *{box-sizing:border-box}html,body{margin:0}
-body{font:400 9.6pt/1.55 Plex,Arial,sans-serif;color:#13202F;background:#F7F3EC}
-.page{width:210mm;height:297mm;padding:15mm 16mm 13mm;position:relative;overflow:hidden;page-break-after:always;background:#F7F3EC}
+body{font:400 9.6pt/1.55 Plex,Arial,sans-serif;color:#0E1A2B;background:#FFFFFF}
+.page{width:210mm;height:297mm;padding:15mm 16mm 13mm;position:relative;overflow:hidden;page-break-after:always;background:#FFFFFF}
 .page:last-child{page-break-after:auto}
-.mast{display:flex;align-items:center;gap:10px;border-bottom:.6pt solid #CDBF9F;padding-bottom:8px;margin-bottom:14px}
-.mast b{font:500 13pt/1.1 Newsreader,serif;display:block}.mast small{font:500 6.8pt/1.3 Mono,monospace;letter-spacing:.12em;text-transform:uppercase;color:#80602F}
-.mast .r{margin-left:auto;text-align:right;font:500 6.8pt/1.5 Mono,monospace;letter-spacing:.08em;color:#555F6C;text-transform:uppercase}
-.eyebrow{font:500 7pt/1.3 Mono,monospace;letter-spacing:.16em;text-transform:uppercase;color:#80602F;margin:0 0 6px}
+.mast{display:flex;align-items:center;gap:10px;border-bottom:.6pt solid #D5DBE4;padding-bottom:8px;margin-bottom:14px}
+.mast b{font:500 13pt/1.1 Newsreader,serif;display:block}.mast small{font:600 6.6pt/1.3 Plex,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#2F5583}
+.mast .r{margin-left:auto;text-align:right;font:500 6.8pt/1.5 Plex,sans-serif;letter-spacing:.08em;color:#4A5566;text-transform:uppercase}
+.eyebrow{font:500 7pt/1.3 Plex,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#2F5583;margin:0 0 6px}
 h1{font:400 25pt/1.08 Newsreader,serif;letter-spacing:-.01em;margin:0 0 8px}
-h1 em{color:#80602F}
+h1 em{color:#2F5583}
 h2{font:400 13.5pt/1.2 Newsreader,serif;margin:0 0 6px}
 h3{font:600 9.4pt/1.3 Plex,sans-serif;margin:0 0 3px}
-p{margin:0 0 7px;color:#3E4855}
-.lead{font-size:10.6pt;line-height:1.55;color:#13202F;max-width:150mm}
-.band{background:#0F1C2B;color:#F4EFE6;margin:12px -16mm 14px;padding:12px 16mm;display:grid;grid-template-columns:repeat(5,1fr);gap:0}
-.band div{padding:2px 10px;border-left:.6pt solid #2C405A}.band div:first-child{padding-left:0;border:0}
-.band b{display:block;font:400 15pt/1.1 Newsreader,serif;color:#F4EFE6}.band small{display:block;font:500 6.4pt/1.35 Mono,monospace;letter-spacing:.06em;text-transform:uppercase;color:#B4BFCB;margin-top:4px}
+p{margin:0 0 7px;color:#3A4556;text-align:justify;hyphens:auto}
+.lead{font-size:10.6pt;line-height:1.55;color:#0E1A2B;max-width:150mm}
+.band{background:#0B1F3A;color:#F4EFE6;margin:12px -16mm 14px;padding:12px 16mm;display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.band div{padding:2px 10px;border-left:.6pt solid #2A4468}.band div:first-child{padding-left:0;border:0}
+.band b{display:block;font:400 15pt/1.1 Newsreader,serif;color:#F4EFE6}.band small{display:block;font:500 6.4pt/1.35 Plex,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#B4BFCB;margin-top:4px}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}
-.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px 16px}
-.rule{border-top:.6pt solid #CDBF9F;padding-top:9px;margin-top:10px}
-.cred{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:.6pt solid #CDBF9F;border-bottom:.6pt solid #CDBF9F;margin:6px 0 4px}
-.cred div{padding:7px 8px;border-left:.6pt solid #DAD2C4}.cred div:first-child{border:0;padding-left:0}
-.cred b{display:block;font:600 8.6pt/1.3 Plex}.cred small{color:#555F6C;font-size:7.4pt}
-.prog{border-top:.6pt solid #CDBF9F;padding-top:8px}
-.prog .m{font:500 6.6pt/1.4 Mono,monospace;letter-spacing:.1em;text-transform:uppercase;color:#80602F;margin-bottom:3px}
+.cols3 p,.cred p{text-align:left}.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px 16px}
+.rule{border-top:.6pt solid #D5DBE4;padding-top:9px;margin-top:10px}
+.cred{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:.6pt solid #D5DBE4;border-bottom:.6pt solid #D5DBE4;margin:6px 0 4px}
+.cred div{padding:7px 8px;border-left:.6pt solid #DDE2E9}.cred div:first-child{border:0;padding-left:0}
+.cred b{display:block;font:600 8.6pt/1.3 Plex}.cred small{color:#4A5566;font-size:7.4pt}
+.prog{border-top:.6pt solid #D5DBE4;padding-top:8px}
+.prog .m{font:500 6.6pt/1.4 Plex,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#2F5583;margin-bottom:3px}
 .prog h3{font:400 12pt/1.2 Newsreader,serif;margin-bottom:4px}
 .timeline{margin:0;padding:0;list-style:none}
-.timeline li{display:grid;grid-template-columns:36mm 1fr;gap:10px;padding:5px 0;border-bottom:.4pt solid #E2DACB}
-.timeline .d{font:500 7pt/1.5 Mono,monospace;letter-spacing:.04em;color:#555F6C}
-.foot{position:absolute;left:16mm;right:16mm;bottom:9mm;display:flex;justify-content:space-between;font:500 6.6pt/1.4 Mono,monospace;letter-spacing:.06em;color:#6B7480;border-top:.6pt solid #CDBF9F;padding-top:6px;text-transform:uppercase}
+.timeline li{display:grid;grid-template-columns:36mm 1fr;gap:10px;padding:5px 0;border-bottom:.4pt solid #E6EAF0}
+.timeline .d{font:500 7pt/1.5 Plex,sans-serif;letter-spacing:.04em;color:#4A5566}
+.foot{position:absolute;left:16mm;right:16mm;bottom:9mm;display:flex;justify-content:space-between;font:500 6.6pt/1.4 Plex,sans-serif;letter-spacing:.06em;color:#6B7480;border-top:.6pt solid #D5DBE4;padding-top:6px;text-transform:uppercase}
 figure{margin:6px 0 4px}figure svg{width:100%;height:auto;display:block}
-figcaption{font-size:7.6pt;color:#555F6C;margin-top:4px}
-.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:8.6pt}.kv dt{font:500 6.8pt/1.6 Mono,monospace;letter-spacing:.08em;text-transform:uppercase;color:#80602F}.kv dd{margin:0}
+figcaption{font-size:7.6pt;color:#4A5566;margin-top:4px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:8.6pt}.kv dt{font:500 6.8pt/1.6 Plex,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#2F5583}.kv dd{margin:0}
 `;
 const doc = (title, pages) => `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(title)}</title><meta name="author" content="Ajay M. Wagh"><style>${CSS}</style></head><body>${pages.join('')}</body></html>`;
-const mast = right => `<div class="mast">${MARK}<div><b>Ajay M. Wagh</b><small>Program &amp; Delivery Leadership · Smart Mobility</small></div><div class="r">${right}</div></div>`;
+const mast = right => `<div class="mast">${MARK}<div><b>Ajay M. Wagh</b><small>Technology Program &amp; Delivery Leadership</small></div><div class="r">${right}</div></div>`;
 const foot = (l, r) => `<div class="foot"><span>${l}</span><span>${r}</span></div>`;
 const HL = [['17+', 'Years in program and project delivery'], ['₹200+ Cr', 'Program portfolio (~US$21M)'], ['99%+', 'System uptime'], ['Zero', 'SLA penalties'], ['₹9+ Cr', 'OPEX managed (~US$1M)']];
 const COMP = [['Program governance', 'Integrated planning, decisions, change, risk and acceptance.'], ['Commercial awareness', 'Contractual obligations, supplier management and cost-impact reviews.'], ['Technology integration', 'AFC, ITS, ITMS, AVLS, PIS, enterprise mobility, system integration.'], ['Service leadership', 'SLA, escalation, incident governance, knowledge transfer and transition.'], ['Stakeholder management', 'Government clients, vendors, cross-functional and field teams.'], ['Operating-model design', 'Distributed service delivery, readiness, continuity and improvement.']];

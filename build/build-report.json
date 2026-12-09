@@ -10,7 +10,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 33847
+  "bytes": 33859
  },
  {
   "route": "about",
@@ -23,7 +23,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 29572
+  "bytes": 29627
  },
  {
   "route": "career",
@@ -36,7 +36,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 24048
+  "bytes": 24060
  },
  {
   "route": "recruiter",
@@ -49,7 +49,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 27469
+  "bytes": 27481
  },
  {
   "route": "projects",
@@ -62,7 +62,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 23201
+  "bytes": 23213
  },
  {
   "route": "project/surat",
@@ -75,7 +75,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 29498
+  "bytes": 29513
  },
  {
   "route": "project/upsrtc",
@@ -88,7 +88,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 26776
+  "bytes": 26816
  },
  {
   "route": "project/msrtc",
@@ -101,7 +101,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 26224
+  "bytes": 26278
  },
  {
   "route": "project/planning",
@@ -114,7 +114,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 25608
+  "bytes": 25648
  },
  {
   "route": "impact",
@@ -127,7 +127,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 18859
+  "bytes": 18871
  },
  {
   "route": "insights",
@@ -140,7 +140,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 24207
+  "bytes": 24219
  },
  {
   "route": "article/smart-city-playbook-2",
@@ -153,7 +153,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 26903
+  "bytes": 26915
  },
  {
   "route": "article/smart-city-playbook-1",
@@ -166,7 +166,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 25688
+  "bytes": 25700
  },
  {
   "route": "article/government-meetings-collaboration",
@@ -179,7 +179,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 22722
+  "bytes": 22734
  },
  {
   "route": "article/leadership-team-delegation",
@@ -192,7 +192,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 20500
+  "bytes": 20512
  },
  {
   "route": "article/maya-and-buzzy-afc-adventure",
@@ -205,7 +205,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 19670
+  "bytes": 19682
  },
  {
   "route": "article/mystery-of-misty-mountain-risk-management",
@@ -218,7 +218,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 19916
+  "bytes": 19928
  },
  {
   "route": "article/tara-and-the-talking-buses",
@@ -231,7 +231,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 19475
+  "bytes": 19487
  },
  {
   "route": "toolkit",
@@ -244,7 +244,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 18282
+  "bytes": 18294
  },
  {
   "route": "toolkit/transit-readiness-scorecard",
@@ -257,7 +257,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 25632
+  "bytes": 25644
  },
  {
   "route": "cv",
@@ -270,7 +270,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 18075
+  "bytes": 18087
  },
  {
   "route": "cv/0",
@@ -283,7 +283,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 20698
+  "bytes": 20710
  },
  {
   "route": "cv/1",
@@ -296,7 +296,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 20686
+  "bytes": 20698
  },
  {
   "route": "cv/2",
@@ -309,7 +309,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 20789
+  "bytes": 20801
  },
  {
   "route": "cv/3",
@@ -322,7 +322,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 20786
+  "bytes": 20798
  },
  {
   "route": "cv/4",
@@ -335,7 +335,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 20792
+  "bytes": 20804
  },
  {
   "route": "cv/5",
@@ -348,7 +348,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 20741
+  "bytes": 20753
  },
  {
   "route": "credentials",
@@ -361,7 +361,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 33266
+  "bytes": 33278
  },
  {
   "route": "gallery",
@@ -374,7 +374,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 40649
+  "bytes": 40633
  },
  {
   "route": "media-video",
@@ -387,7 +387,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 16127
+  "bytes": 16139
  },
  {
   "route": "services",
@@ -400,7 +400,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 18516
+  "bytes": 18528
  },
  {
   "route": "connect",
@@ -413,7 +413,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 31267
+  "bytes": 31279
  },
  {
   "route": "resources",
@@ -426,7 +426,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": false,
-  "bytes": 20263
+  "bytes": 20275
  },
  {
   "route": "search",
@@ -439,7 +439,7 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": true,
-  "bytes": 15932
+  "bytes": 15944
  },
  {
   "route": "privacy",
@@ -452,6 +452,6 @@
   ],
   "lastmod": "2026-12-09",
   "noindex": true,
-  "bytes": 17751
+  "bytes": 17763
  }
 ]
