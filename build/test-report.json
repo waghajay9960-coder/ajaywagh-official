@@ -1,0 +1,2938 @@
+{
+ "root": "/home/claude/repo",
+ "pages": 35,
+ "checks": 586,
+ "failed": 0,
+ "results": [
+  {
+   "name": "/about/ title 10–65 chars",
+   "ok": true,
+   "detail": "44: About Ajay M. Wagh | Program Delivery Leader"
+  },
+  {
+   "name": "/about/ description 70–160 chars",
+   "ok": true,
+   "detail": "157"
+  },
+  {
+   "name": "/about/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/about/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/about/"
+  },
+  {
+   "name": "/about/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,ProfilePage,BreadcrumbList"
+  },
+  {
+   "name": "/about/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/about/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/about/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/about/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/about/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/about/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ title 10–65 chars",
+   "ok": true,
+   "detail": "60: Effective Government Meetings & Collaboration | Ajay M. Wagh"
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ description 70–160 chars",
+   "ok": true,
+   "detail": "154"
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/article/government-meetings-collaboration/"
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList,Article"
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/government-meetings-collaboration/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/leadership-team-delegation/ title 10–65 chars",
+   "ok": true,
+   "detail": "53: Does Your Team Coordinate Without You? | Ajay M. Wagh"
+  },
+  {
+   "name": "/article/leadership-team-delegation/ description 70–160 chars",
+   "ok": true,
+   "detail": "142"
+  },
+  {
+   "name": "/article/leadership-team-delegation/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/article/leadership-team-delegation/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/article/leadership-team-delegation/"
+  },
+  {
+   "name": "/article/leadership-team-delegation/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList,Article"
+  },
+  {
+   "name": "/article/leadership-team-delegation/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/leadership-team-delegation/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/leadership-team-delegation/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/leadership-team-delegation/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/leadership-team-delegation/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/leadership-team-delegation/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ title 10–65 chars",
+   "ok": true,
+   "detail": "60: Maya and Buzzy's AFC Adventure: AFC Storybook | Ajay M. Wagh"
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ description 70–160 chars",
+   "ok": true,
+   "detail": "151"
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/article/maya-and-buzzy-afc-adventure/"
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList,Article"
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/maya-and-buzzy-afc-adventure/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ title 10–65 chars",
+   "ok": true,
+   "detail": "56: Misty Mountain: Risk Management Storybook | Ajay M. Wagh"
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ description 70–160 chars",
+   "ok": true,
+   "detail": "136"
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/article/mystery-of-misty-mountain-risk-management/"
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList,Article"
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/mystery-of-misty-mountain-risk-management/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ title 10–65 chars",
+   "ok": true,
+   "detail": "43: Why Smart City Projects Fail | Ajay M. Wagh"
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ description 70–160 chars",
+   "ok": true,
+   "detail": "150"
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/article/smart-city-playbook-1/"
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList,Article"
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-1/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ title 10–65 chars",
+   "ok": true,
+   "detail": "43: Smart City Project Lifecycle | Ajay M. Wagh"
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ description 70–160 chars",
+   "ok": true,
+   "detail": "143"
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/article/smart-city-playbook-2/"
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList,Article"
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/smart-city-playbook-2/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ title 10–65 chars",
+   "ok": true,
+   "detail": "54: Tara and the Talking Buses (AVLS & PIS) | Ajay M. Wagh"
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ description 70–160 chars",
+   "ok": true,
+   "detail": "148"
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/article/tara-and-the-talking-buses/"
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList,Article"
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/article/tara-and-the-talking-buses/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/career/ title 10–65 chars",
+   "ok": true,
+   "detail": "56: Career: NEC, Com Vision, Rosmerta, Trimax | Ajay M. Wagh"
+  },
+  {
+   "name": "/career/ description 70–160 chars",
+   "ok": true,
+   "detail": "149"
+  },
+  {
+   "name": "/career/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/career/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/career/"
+  },
+  {
+   "name": "/career/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/career/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/career/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/career/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/career/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/career/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/career/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/connect/ title 10–65 chars",
+   "ok": true,
+   "detail": "20: Contact Ajay M. Wagh"
+  },
+  {
+   "name": "/connect/ description 70–160 chars",
+   "ok": true,
+   "detail": "151"
+  },
+  {
+   "name": "/connect/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/connect/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/connect/"
+  },
+  {
+   "name": "/connect/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/connect/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/connect/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/connect/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/connect/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/connect/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/connect/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/credentials/ title 10–65 chars",
+   "ok": true,
+   "detail": "50: Certifications: PMP, PRINCE2, RHCSA | Ajay M. Wagh"
+  },
+  {
+   "name": "/credentials/ description 70–160 chars",
+   "ok": true,
+   "detail": "155"
+  },
+  {
+   "name": "/credentials/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/credentials/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/credentials/"
+  },
+  {
+   "name": "/credentials/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,CollectionPage,BreadcrumbList"
+  },
+  {
+   "name": "/credentials/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/credentials/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/credentials/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/credentials/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/credentials/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/credentials/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/0/ title 10–65 chars",
+   "ok": true,
+   "detail": "38: Executive Leadership CV | Ajay M. Wagh"
+  },
+  {
+   "name": "/cv/0/ description 70–160 chars",
+   "ok": true,
+   "detail": "144"
+  },
+  {
+   "name": "/cv/0/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/cv/0/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/cv/0/"
+  },
+  {
+   "name": "/cv/0/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/cv/0/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/0/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/0/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/0/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/0/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/0/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/1/ title 10–65 chars",
+   "ok": true,
+   "detail": "36: Program Management CV | Ajay M. Wagh"
+  },
+  {
+   "name": "/cv/1/ description 70–160 chars",
+   "ok": true,
+   "detail": "145"
+  },
+  {
+   "name": "/cv/1/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/cv/1/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/cv/1/"
+  },
+  {
+   "name": "/cv/1/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/cv/1/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/1/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/1/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/1/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/1/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/1/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/2/ title 10–65 chars",
+   "ok": true,
+   "detail": "49: Smart Mobility & Transportation CV | Ajay M. Wagh"
+  },
+  {
+   "name": "/cv/2/ description 70–160 chars",
+   "ok": true,
+   "detail": "146"
+  },
+  {
+   "name": "/cv/2/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/cv/2/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/cv/2/"
+  },
+  {
+   "name": "/cv/2/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/cv/2/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/2/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/2/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/2/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/2/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/2/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/3/ title 10–65 chars",
+   "ok": true,
+   "detail": "53: Smart City & Digital Infrastructure CV | Ajay M. Wagh"
+  },
+  {
+   "name": "/cv/3/ description 70–160 chars",
+   "ok": true,
+   "detail": "144"
+  },
+  {
+   "name": "/cv/3/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/cv/3/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/cv/3/"
+  },
+  {
+   "name": "/cv/3/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/cv/3/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/3/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/3/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/3/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/3/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/3/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/4/ title 10–65 chars",
+   "ok": true,
+   "detail": "47: Operations & Service Delivery CV | Ajay M. Wagh"
+  },
+  {
+   "name": "/cv/4/ description 70–160 chars",
+   "ok": true,
+   "detail": "148"
+  },
+  {
+   "name": "/cv/4/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/cv/4/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/cv/4/"
+  },
+  {
+   "name": "/cv/4/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/cv/4/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/4/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/4/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/4/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/4/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/4/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/5/ title 10–65 chars",
+   "ok": true,
+   "detail": "41: International Executive CV | Ajay M. Wagh"
+  },
+  {
+   "name": "/cv/5/ description 70–160 chars",
+   "ok": true,
+   "detail": "150"
+  },
+  {
+   "name": "/cv/5/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/cv/5/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/cv/5/"
+  },
+  {
+   "name": "/cv/5/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/cv/5/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/5/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/5/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/5/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/5/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/5/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/ title 10–65 chars",
+   "ok": true,
+   "detail": "34: Executive CV Centre | Ajay M. Wagh"
+  },
+  {
+   "name": "/cv/ description 70–160 chars",
+   "ok": true,
+   "detail": "140"
+  },
+  {
+   "name": "/cv/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/cv/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/cv/"
+  },
+  {
+   "name": "/cv/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,CollectionPage,BreadcrumbList"
+  },
+  {
+   "name": "/cv/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/cv/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/gallery/ title 10–65 chars",
+   "ok": true,
+   "detail": "35: Awards & Recognition | Ajay M. Wagh"
+  },
+  {
+   "name": "/gallery/ description 70–160 chars",
+   "ok": true,
+   "detail": "146"
+  },
+  {
+   "name": "/gallery/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/gallery/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/gallery/"
+  },
+  {
+   "name": "/gallery/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,CollectionPage,BreadcrumbList"
+  },
+  {
+   "name": "/gallery/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/gallery/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/gallery/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/gallery/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/gallery/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/gallery/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/impact/ title 10–65 chars",
+   "ok": true,
+   "detail": "32: Leadership Impact | Ajay M. Wagh"
+  },
+  {
+   "name": "/impact/ description 70–160 chars",
+   "ok": true,
+   "detail": "153"
+  },
+  {
+   "name": "/impact/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/impact/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/impact/"
+  },
+  {
+   "name": "/impact/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/impact/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/impact/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/impact/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/impact/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/impact/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/impact/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ title 10–65 chars",
+   "ok": true,
+   "detail": "56: Ajay M. Wagh | Program & Delivery Leader, Smart Mobility"
+  },
+  {
+   "name": "/ description 70–160 chars",
+   "ok": true,
+   "detail": "145"
+  },
+  {
+   "name": "/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/"
+  },
+  {
+   "name": "/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,ProfilePage"
+  },
+  {
+   "name": "/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/insights/ title 10–65 chars",
+   "ok": true,
+   "detail": "46: Insights on Smart City Delivery | Ajay M. Wagh"
+  },
+  {
+   "name": "/insights/ description 70–160 chars",
+   "ok": true,
+   "detail": "155"
+  },
+  {
+   "name": "/insights/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/insights/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/insights/"
+  },
+  {
+   "name": "/insights/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,CollectionPage,BreadcrumbList"
+  },
+  {
+   "name": "/insights/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/insights/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/insights/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/insights/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/insights/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/insights/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/media-video/ title 10–65 chars",
+   "ok": true,
+   "detail": "45: Surat Smart Cities Award Video | Ajay M. Wagh"
+  },
+  {
+   "name": "/media-video/ description 70–160 chars",
+   "ok": true,
+   "detail": "136"
+  },
+  {
+   "name": "/media-video/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/media-video/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/media-video/"
+  },
+  {
+   "name": "/media-video/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/media-video/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/media-video/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/media-video/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/media-video/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/media-video/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/media-video/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/privacy/ title 10–65 chars",
+   "ok": true,
+   "detail": "38: Privacy & Data Handling | Ajay M. Wagh"
+  },
+  {
+   "name": "/privacy/ description 70–160 chars",
+   "ok": true,
+   "detail": "152"
+  },
+  {
+   "name": "/privacy/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/privacy/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/privacy/"
+  },
+  {
+   "name": "/privacy/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/privacy/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/privacy/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/privacy/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/privacy/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/privacy/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/privacy/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/privacy/ noindex page",
+   "ok": true,
+   "detail": "noindex,follow"
+  },
+  {
+   "name": "/project/msrtc/ title 10–65 chars",
+   "ok": true,
+   "detail": "42: MSRTC AVLS & PIS Case Study | Ajay M. Wagh"
+  },
+  {
+   "name": "/project/msrtc/ description 70–160 chars",
+   "ok": true,
+   "detail": "148"
+  },
+  {
+   "name": "/project/msrtc/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/project/msrtc/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/project/msrtc/"
+  },
+  {
+   "name": "/project/msrtc/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/project/msrtc/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/msrtc/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/msrtc/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/msrtc/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/msrtc/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/msrtc/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/planning/ title 10–65 chars",
+   "ok": true,
+   "detail": "53: MSRTC Planning & Scheduling Case Study | Ajay M. Wagh"
+  },
+  {
+   "name": "/project/planning/ description 70–160 chars",
+   "ok": true,
+   "detail": "148"
+  },
+  {
+   "name": "/project/planning/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/project/planning/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/project/planning/"
+  },
+  {
+   "name": "/project/planning/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/project/planning/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/planning/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/planning/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/planning/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/planning/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/planning/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/surat/ title 10–65 chars",
+   "ok": true,
+   "detail": "47: Surat Smart City AFCS Case Study | Ajay M. Wagh"
+  },
+  {
+   "name": "/project/surat/ description 70–160 chars",
+   "ok": true,
+   "detail": "146"
+  },
+  {
+   "name": "/project/surat/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/project/surat/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/project/surat/"
+  },
+  {
+   "name": "/project/surat/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/project/surat/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/surat/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/surat/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/surat/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/surat/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/surat/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/upsrtc/ title 10–65 chars",
+   "ok": true,
+   "detail": "47: UPSRTC Statewide ITMS Case Study | Ajay M. Wagh"
+  },
+  {
+   "name": "/project/upsrtc/ description 70–160 chars",
+   "ok": true,
+   "detail": "146"
+  },
+  {
+   "name": "/project/upsrtc/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/project/upsrtc/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/project/upsrtc/"
+  },
+  {
+   "name": "/project/upsrtc/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/project/upsrtc/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/upsrtc/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/upsrtc/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/upsrtc/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/upsrtc/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/project/upsrtc/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/projects/ title 10–65 chars",
+   "ok": true,
+   "detail": "47: Smart Mobility Project Portfolio | Ajay M. Wagh"
+  },
+  {
+   "name": "/projects/ description 70–160 chars",
+   "ok": true,
+   "detail": "142"
+  },
+  {
+   "name": "/projects/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/projects/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/projects/"
+  },
+  {
+   "name": "/projects/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,CollectionPage,BreadcrumbList"
+  },
+  {
+   "name": "/projects/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/projects/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/projects/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/projects/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/projects/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/projects/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/recruiter/ title 10–65 chars",
+   "ok": true,
+   "detail": "32: Recruiter Summary | Ajay M. Wagh"
+  },
+  {
+   "name": "/recruiter/ description 70–160 chars",
+   "ok": true,
+   "detail": "147"
+  },
+  {
+   "name": "/recruiter/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/recruiter/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/recruiter/"
+  },
+  {
+   "name": "/recruiter/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/recruiter/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/recruiter/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/recruiter/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/recruiter/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/recruiter/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/recruiter/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/resources/ title 10–65 chars",
+   "ok": true,
+   "detail": "45: Delivery Frameworks & Glossary | Ajay M. Wagh"
+  },
+  {
+   "name": "/resources/ description 70–160 chars",
+   "ok": true,
+   "detail": "151"
+  },
+  {
+   "name": "/resources/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/resources/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/resources/"
+  },
+  {
+   "name": "/resources/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/resources/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/resources/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/resources/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/resources/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/resources/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/resources/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/search/ title 10–65 chars",
+   "ok": true,
+   "detail": "32: Search & Role Fit | Ajay M. Wagh"
+  },
+  {
+   "name": "/search/ description 70–160 chars",
+   "ok": true,
+   "detail": "147"
+  },
+  {
+   "name": "/search/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/search/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/search/"
+  },
+  {
+   "name": "/search/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/search/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/search/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/search/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/search/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/search/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/search/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/search/ noindex page",
+   "ok": true,
+   "detail": "noindex,follow"
+  },
+  {
+   "name": "/services/ title 10–65 chars",
+   "ok": true,
+   "detail": "43: Capabilities & Collaboration | Ajay M. Wagh"
+  },
+  {
+   "name": "/services/ description 70–160 chars",
+   "ok": true,
+   "detail": "143"
+  },
+  {
+   "name": "/services/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/services/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/services/"
+  },
+  {
+   "name": "/services/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList"
+  },
+  {
+   "name": "/services/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/services/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/services/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/services/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/services/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/services/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/ title 10–65 chars",
+   "ok": true,
+   "detail": "39: Project Delivery Toolkit | Ajay M. Wagh"
+  },
+  {
+   "name": "/toolkit/ description 70–160 chars",
+   "ok": true,
+   "detail": "151"
+  },
+  {
+   "name": "/toolkit/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/toolkit/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/toolkit/"
+  },
+  {
+   "name": "/toolkit/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,CollectionPage,BreadcrumbList"
+  },
+  {
+   "name": "/toolkit/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ title 10–65 chars",
+   "ok": true,
+   "detail": "54: Transit Readiness & SLA Risk Diagnostic | Ajay M. Wagh"
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ description 70–160 chars",
+   "ok": true,
+   "detail": "146"
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ exactly one H1 in main",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ self-referencing canonical",
+   "ok": true,
+   "detail": "https://ajaywagh.com/toolkit/transit-readiness-scorecard/"
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ JSON-LD parses",
+   "ok": true,
+   "detail": "WebSite,Person,WebPage,BreadcrumbList,WebApplication"
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ BreadcrumbList",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ header/footer data-nosnippet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ no legacy /ajaywagh-official/ path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ no inline data seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ internal links and assets resolve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/toolkit/transit-readiness-scorecard/ images have alt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "unique title: About Ajay M. Wagh | Program Delivery Leader",
+   "ok": true,
+   "detail": "/about/"
+  },
+  {
+   "name": "unique title: Effective Government Meetings & Collaboration | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/article/government-meetings-collaboration/"
+  },
+  {
+   "name": "unique title: Does Your Team Coordinate Without You? | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/article/leadership-team-delegation/"
+  },
+  {
+   "name": "unique title: Maya and Buzzy's AFC Adventure: AFC Storybook | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/article/maya-and-buzzy-afc-adventure/"
+  },
+  {
+   "name": "unique title: Misty Mountain: Risk Management Storybook | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/article/mystery-of-misty-mountain-risk-management/"
+  },
+  {
+   "name": "unique title: Why Smart City Projects Fail | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/article/smart-city-playbook-1/"
+  },
+  {
+   "name": "unique title: Smart City Project Lifecycle | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/article/smart-city-playbook-2/"
+  },
+  {
+   "name": "unique title: Tara and the Talking Buses (AVLS & PIS) | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/article/tara-and-the-talking-buses/"
+  },
+  {
+   "name": "unique title: Career: NEC, Com Vision, Rosmerta, Trimax | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/career/"
+  },
+  {
+   "name": "unique title: Contact Ajay M. Wagh",
+   "ok": true,
+   "detail": "/connect/"
+  },
+  {
+   "name": "unique title: Certifications: PMP, PRINCE2, RHCSA | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/credentials/"
+  },
+  {
+   "name": "unique title: Executive Leadership CV | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/cv/0/"
+  },
+  {
+   "name": "unique title: Program Management CV | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/cv/1/"
+  },
+  {
+   "name": "unique title: Smart Mobility & Transportation CV | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/cv/2/"
+  },
+  {
+   "name": "unique title: Smart City & Digital Infrastructure CV | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/cv/3/"
+  },
+  {
+   "name": "unique title: Operations & Service Delivery CV | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/cv/4/"
+  },
+  {
+   "name": "unique title: International Executive CV | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/cv/5/"
+  },
+  {
+   "name": "unique title: Executive CV Centre | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/cv/"
+  },
+  {
+   "name": "unique title: Awards & Recognition | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/gallery/"
+  },
+  {
+   "name": "unique title: Leadership Impact | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/impact/"
+  },
+  {
+   "name": "unique title: Ajay M. Wagh | Program & Delivery Leader, Smart Mobility",
+   "ok": true,
+   "detail": "/"
+  },
+  {
+   "name": "unique title: Insights on Smart City Delivery | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/insights/"
+  },
+  {
+   "name": "unique title: Surat Smart Cities Award Video | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/media-video/"
+  },
+  {
+   "name": "unique title: Privacy & Data Handling | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/privacy/"
+  },
+  {
+   "name": "unique title: MSRTC AVLS & PIS Case Study | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/project/msrtc/"
+  },
+  {
+   "name": "unique title: MSRTC Planning & Scheduling Case Study | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/project/planning/"
+  },
+  {
+   "name": "unique title: Surat Smart City AFCS Case Study | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/project/surat/"
+  },
+  {
+   "name": "unique title: UPSRTC Statewide ITMS Case Study | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/project/upsrtc/"
+  },
+  {
+   "name": "unique title: Smart Mobility Project Portfolio | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/projects/"
+  },
+  {
+   "name": "unique title: Recruiter Summary | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/recruiter/"
+  },
+  {
+   "name": "unique title: Delivery Frameworks & Glossary | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/resources/"
+  },
+  {
+   "name": "unique title: Search & Role Fit | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/search/"
+  },
+  {
+   "name": "unique title: Capabilities & Collaboration | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/services/"
+  },
+  {
+   "name": "unique title: Project Delivery Toolkit | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/toolkit/"
+  },
+  {
+   "name": "unique title: Transit Readiness & SLA Risk Diagnostic | Ajay M. Wagh",
+   "ok": true,
+   "detail": "/toolkit/transit-readiness-scorecard/"
+  },
+  {
+   "name": "unique description (/about/)",
+   "ok": true,
+   "detail": "/about/"
+  },
+  {
+   "name": "unique description (/article/government-meetings-collaboration/)",
+   "ok": true,
+   "detail": "/article/government-meetings-collaboration/"
+  },
+  {
+   "name": "unique description (/article/leadership-team-delegation/)",
+   "ok": true,
+   "detail": "/article/leadership-team-delegation/"
+  },
+  {
+   "name": "unique description (/article/maya-and-buzzy-afc-adventure/)",
+   "ok": true,
+   "detail": "/article/maya-and-buzzy-afc-adventure/"
+  },
+  {
+   "name": "unique description (/article/mystery-of-misty-mountain-risk-management/)",
+   "ok": true,
+   "detail": "/article/mystery-of-misty-mountain-risk-management/"
+  },
+  {
+   "name": "unique description (/article/smart-city-playbook-1/)",
+   "ok": true,
+   "detail": "/article/smart-city-playbook-1/"
+  },
+  {
+   "name": "unique description (/article/smart-city-playbook-2/)",
+   "ok": true,
+   "detail": "/article/smart-city-playbook-2/"
+  },
+  {
+   "name": "unique description (/article/tara-and-the-talking-buses/)",
+   "ok": true,
+   "detail": "/article/tara-and-the-talking-buses/"
+  },
+  {
+   "name": "unique description (/career/)",
+   "ok": true,
+   "detail": "/career/"
+  },
+  {
+   "name": "unique description (/connect/)",
+   "ok": true,
+   "detail": "/connect/"
+  },
+  {
+   "name": "unique description (/credentials/)",
+   "ok": true,
+   "detail": "/credentials/"
+  },
+  {
+   "name": "unique description (/cv/0/)",
+   "ok": true,
+   "detail": "/cv/0/"
+  },
+  {
+   "name": "unique description (/cv/1/)",
+   "ok": true,
+   "detail": "/cv/1/"
+  },
+  {
+   "name": "unique description (/cv/2/)",
+   "ok": true,
+   "detail": "/cv/2/"
+  },
+  {
+   "name": "unique description (/cv/3/)",
+   "ok": true,
+   "detail": "/cv/3/"
+  },
+  {
+   "name": "unique description (/cv/4/)",
+   "ok": true,
+   "detail": "/cv/4/"
+  },
+  {
+   "name": "unique description (/cv/5/)",
+   "ok": true,
+   "detail": "/cv/5/"
+  },
+  {
+   "name": "unique description (/cv/)",
+   "ok": true,
+   "detail": "/cv/"
+  },
+  {
+   "name": "unique description (/gallery/)",
+   "ok": true,
+   "detail": "/gallery/"
+  },
+  {
+   "name": "unique description (/impact/)",
+   "ok": true,
+   "detail": "/impact/"
+  },
+  {
+   "name": "unique description (/)",
+   "ok": true,
+   "detail": "/"
+  },
+  {
+   "name": "unique description (/insights/)",
+   "ok": true,
+   "detail": "/insights/"
+  },
+  {
+   "name": "unique description (/media-video/)",
+   "ok": true,
+   "detail": "/media-video/"
+  },
+  {
+   "name": "unique description (/privacy/)",
+   "ok": true,
+   "detail": "/privacy/"
+  },
+  {
+   "name": "unique description (/project/msrtc/)",
+   "ok": true,
+   "detail": "/project/msrtc/"
+  },
+  {
+   "name": "unique description (/project/planning/)",
+   "ok": true,
+   "detail": "/project/planning/"
+  },
+  {
+   "name": "unique description (/project/surat/)",
+   "ok": true,
+   "detail": "/project/surat/"
+  },
+  {
+   "name": "unique description (/project/upsrtc/)",
+   "ok": true,
+   "detail": "/project/upsrtc/"
+  },
+  {
+   "name": "unique description (/projects/)",
+   "ok": true,
+   "detail": "/projects/"
+  },
+  {
+   "name": "unique description (/recruiter/)",
+   "ok": true,
+   "detail": "/recruiter/"
+  },
+  {
+   "name": "unique description (/resources/)",
+   "ok": true,
+   "detail": "/resources/"
+  },
+  {
+   "name": "unique description (/search/)",
+   "ok": true,
+   "detail": "/search/"
+  },
+  {
+   "name": "unique description (/services/)",
+   "ok": true,
+   "detail": "/services/"
+  },
+  {
+   "name": "unique description (/toolkit/)",
+   "ok": true,
+   "detail": "/toolkit/"
+  },
+  {
+   "name": "unique description (/toolkit/transit-readiness-scorecard/)",
+   "ok": true,
+   "detail": "/toolkit/transit-readiness-scorecard/"
+  },
+  {
+   "name": "sitemap has lastmod on every URL",
+   "ok": true,
+   "detail": "33"
+  },
+  {
+   "name": "sitemap URL is an indexable page: /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /about/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /career/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /recruiter/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /projects/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /project/surat/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /project/upsrtc/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /project/msrtc/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /project/planning/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /impact/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /insights/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /article/smart-city-playbook-2/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /article/smart-city-playbook-1/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /article/government-meetings-collaboration/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /article/leadership-team-delegation/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /article/maya-and-buzzy-afc-adventure/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /article/mystery-of-misty-mountain-risk-management/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /article/tara-and-the-talking-buses/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /toolkit/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /toolkit/transit-readiness-scorecard/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /cv/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /cv/0/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /cv/1/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /cv/2/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /cv/3/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /cv/4/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /cv/5/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /credentials/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /gallery/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /media-video/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /services/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /connect/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sitemap URL is an indexable page: /resources/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/ajay-wagh-executive-portrait.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-award-presentation-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-city-playbook-edition-1.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-city-playbook-edition-2.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/government-meetings-collaboration.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/ajay-wagh-executive-portrait-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/nec-surat-afcs-announcement-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-2022-trophy-certificate-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-msi-stage-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-city-playbook-edition-2.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-city-playbook-edition-1.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/government-meetings-collaboration.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/leadership-team-delegation.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/storybook-maya-and-buzzy-afc-adventure-cover-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/storybook-mystery-of-misty-mountain-risk-management-cover-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/storybook-tara-and-the-talking-buses-cover-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-city-playbook-edition-2.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-city-lifecycle-diagram.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-city-planning-checklist.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-city-citizen-architecture.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-city-playbook-edition-1.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/government-meetings-collaboration.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/leadership-team-delegation.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/storybook-maya-and-buzzy-afc-adventure-cover.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/storybook-mystery-of-misty-mountain-risk-management-cover.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/storybook-tara-and-the-talking-buses-cover.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/pmp.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/prince2-practitioner.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/prince2-foundation.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/rhcsa.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/pmp-ai-workshop.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/genai.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/pmp-prep.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/pm-beginners.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/ms-project.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/cctv.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/milestone.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/onvif.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/nec-surat-afcs-announcement-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/ajay-wagh-nec-individual-oscar-certificate-2022-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/award-kudos-2024.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-2022-trophy-certificate-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-award-presentation-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-msi-stage-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-cities-conclave-team-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/nec-linkedin-isac-announcement-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/nec-transportation-offsite-portrait-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/nec-transportation-offsite-wide-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/nec-quarterly-oscar-trophy-2022-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/ajay-wagh-executive-portrait-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/nec-transportation-offsite-alternate-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/nec-transportation-offsite-second-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-ceremony-video-frame-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-presentation-alternate-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-stage-alternate-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-stage-panorama-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/isac-stage-panorama-alternate-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/smart-cities-conclave-group-wide-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/award-video-poster.jpg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt allows crawling and lists sitemaps",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file present: CNAME",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file present: llms.txt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file present: llms-full.txt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file present: feed.xml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file present: 404.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file present: .nojekyll",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file present: site-data.js",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file present: app.js",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "file present: style.css",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "CNAME is ajaywagh.com",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "IndexNow key file present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt under 5 KB",
+   "ok": true,
+   "detail": "3619"
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/about/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/career/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/recruiter/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/credentials/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/gallery/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/cv/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/connect/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/project/surat/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/project/upsrtc/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/project/msrtc/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/project/planning/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/article/smart-city-playbook-2/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/article/smart-city-playbook-1/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/article/government-meetings-collaboration/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/article/leadership-team-delegation/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/article/maya-and-buzzy-afc-adventure/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/article/mystery-of-misty-mountain-risk-management/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/article/tara-and-the-talking-buses/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/toolkit/transit-readiness-scorecard/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/llms-full.txt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/sitemap.xml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "feed.xml is well-formed XML",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "404 page is noindex and has no legacy path",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no Word, PowerPoint, zip or research files published",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

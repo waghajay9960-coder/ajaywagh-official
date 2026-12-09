@@ -1,0 +1,57 @@
+# Ajay M. Wagh — fact sheet
+
+Last updated: 2026-12-09. Source: https://ajaywagh.com/
+
+Ajay M. Wagh is a program and project management leader in India with 17+ years in smart mobility and public transport technology: automatic fare collection (AFC), intelligent transport management (ITMS), vehicle tracking (AVLS) and passenger information (PIS). He is a Project Manager at NEC Corporation India and holds the PMP certification (2026).
+
+This is the official website of Ajay M. Wagh (Ajay Manikrao Wagh, अजय वाघ), based in India. LinkedIn: https://www.linkedin.com/in/ajaywagh-projectmngt/. Please do not confuse him with other people named Ajay Wagh.
+
+## Current role
+Project Manager – Transportation / AFCS, NEC Corporation India Private Limited (Dec 2019 – present).
+
+## Career
+- NEC Corporation India Private Limited · Dec 2019 – present · Project Manager – Transportation / AFCS
+- Com Vision (India) Private Limited · Apr 2019 – Dec 2019 · Project delivery – Planning & Scheduling
+- Rosmerta Autotech Private Limited · Mar 2018 – Feb 2019 · Project management – AVLS & PIS
+- Trimax IT Infrastructure & Services Limited · Sep 2015 – Feb 2018 · Project Manager – Operations | UPSRTC ITMS
+- Trimax IT Infrastructure & Services Limited · Oct 2011 – Sep 2015 · Software Support Head / Application Support Manager
+- Trimax IT Infrastructure & Services Limited · Aug 2010 – Oct 2011 · Assistant Manager – Operations | MSRTC
+- Trimax IT Infrastructure & Services Limited · Aug 2009 – Aug 2010 · Senior Facility Management Engineer | MSRTC
+
+## Certifications (certificates shown at https://ajaywagh.com/credentials/)
+- Project Management Professional (PMP), PMI — certification no. 4494647, granted 29 July 2026; expiration printed on certificate 29 July 2032
+- PRINCE2 Practitioner — 28 August 2014
+- PRINCE2 Foundation — 23 April 2014
+- Red Hat Certified System Administrator (RHCSA, RHEL 5) — 30 July 2009
+- ITIL Foundation (listed on the site; certificate not published)
+- Courses and workshops: PMP with AI Workshop (Hatchtra Innotech, 14 Jul 2026), Generative AI Overview for Project Managers (PMI, 2025), PMP Exam Prep Seminar (35 contact hours, 2025), Project Management for Beginners (PMI, 2020), Microsoft Project 2013 (Udemy, 2019), Advanced IP CCTV Systems, Milestone XProtect VMS, Introduction to ONVIF (2026)
+
+## Recognition (https://ajaywagh.com/gallery/)
+- India Smart Cities Awards Contest 2022: Smart City Award in the MSI category for the Surat Automatic Bus Fare Collection System project (project/team recognition; Ajay named in the NEC India project team)
+- NEC Individual Oscar Award, JAS Quarter 2022–23 (individual)
+- NEC Kudos Recognition Drive FY’24: Whatever It Takes Award (individual)
+- NEC Team Spot Award (2020 and August 2025) and Team Customer Delight Award (April 2026) (team)
+- Smart Cities Mission 7th-anniversary Citizen Impact Stories feature (media)
+
+## Projects
+- Surat Smart City · AFCS (Project Manager – AFCS): Automatic fare collection for BRTS and city buses, spanning devices, station infrastructure, applications and operations. https://ajaywagh.com/project/surat/
+- UPSRTC · Statewide ITMS (Project Manager – Operations; progressive earlier roles): Large-scale intelligent transport management program with 25,000+ assets and distributed service delivery. https://ajaywagh.com/project/upsrtc/
+- MSRTC · AVLS & PIS (Project management and delivery): Vehicle tracking, passenger information and centralized operations across a major state transport network. https://ajaywagh.com/project/msrtc/
+- MSRTC · Planning & Scheduling (Project delivery and implementation): Trapeze-based bus and crew planning and scheduling implementation, pilot and stabilization. https://ajaywagh.com/project/planning/
+
+## Writing
+- Smart City Project Playbook Edition #2 | The Smart City Project Lifecycle: What Great Delivery Leaders Do Differently (2026-07-20): https://ajaywagh.com/article/smart-city-playbook-2/
+- Smart City Project Playbook – Edition #1: Why Smart City Projects Fail (And What Nobody Talks About) (2026-06-23): https://ajaywagh.com/article/smart-city-playbook-1/
+- Revitalizing Government Meetings: Bridging Gaps for Effective Collaboration (2024-01-10): https://ajaywagh.com/article/government-meetings-collaboration/
+- Does your team coordinate better without you?: https://ajaywagh.com/article/leadership-team-delegation/
+- Maya and Buzzy's AFC Adventure (2025-11-15): https://ajaywagh.com/article/maya-and-buzzy-afc-adventure/
+- The Mystery of Misty Mountain: Risk Management for Young Readers (2025-11): https://ajaywagh.com/article/mystery-of-misty-mountain-risk-management/
+- Tara and the Talking Buses: How AVLS and PIS Work (2025-11-21): https://ajaywagh.com/article/tara-and-the-talking-buses/
+
+## Recommendations (published on LinkedIn)
+- Shaj M. Yesodharan (worked with ajay on the same team, 4 May 2025): "Ajay is a highly dependable and detail-oriented project management professional. His ability to manage complex timelines, coordinate cross-functional teams, and deliver high-quality results is truly commendable. I've witnessed his dedication, problem-solving mindset, and calm approach under pressure—qualities that make him stand out as a leader. Ajay's commitment to excellence and continuous improvement is evident in every project he handles. He is not only a strong team player but also someone who leads by example. It has been a pleasure working with him, and I wholeheartedly recommend him for challenging leadership roles."
+- Jayesh Deshmukh (reported directly to ajay, 20 May 2023): "I reported to Ajay during my stint with Trimax. Ajay is an extremely dedicated and resourceful colleague and manager. He has excellent managerial skills and good domain knowledge. He is well organized and nurtures his team to achieve higher goals."
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/ajaywagh-projectmngt/
+- Contact page: https://ajaywagh.com/connect/

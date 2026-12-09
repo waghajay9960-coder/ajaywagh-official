@@ -1,0 +1,265 @@
+{
+ "routes": [
+  {
+   "route": "home",
+   "type": "profile"
+  },
+  {
+   "route": "about",
+   "type": "profile"
+  },
+  {
+   "route": "career",
+   "type": "page"
+  },
+  {
+   "route": "recruiter",
+   "type": "page"
+  },
+  {
+   "route": "projects",
+   "type": "collection"
+  },
+  {
+   "route": "project/surat",
+   "type": "page"
+  },
+  {
+   "route": "project/upsrtc",
+   "type": "page"
+  },
+  {
+   "route": "project/msrtc",
+   "type": "page"
+  },
+  {
+   "route": "project/planning",
+   "type": "page"
+  },
+  {
+   "route": "impact",
+   "type": "page"
+  },
+  {
+   "route": "insights",
+   "type": "collection"
+  },
+  {
+   "route": "article/smart-city-playbook-2",
+   "type": "article"
+  },
+  {
+   "route": "article/smart-city-playbook-1",
+   "type": "article"
+  },
+  {
+   "route": "article/government-meetings-collaboration",
+   "type": "article"
+  },
+  {
+   "route": "article/leadership-team-delegation",
+   "type": "article"
+  },
+  {
+   "route": "article/maya-and-buzzy-afc-adventure",
+   "type": "storybook"
+  },
+  {
+   "route": "article/mystery-of-misty-mountain-risk-management",
+   "type": "storybook"
+  },
+  {
+   "route": "article/tara-and-the-talking-buses",
+   "type": "storybook"
+  },
+  {
+   "route": "toolkit",
+   "type": "collection"
+  },
+  {
+   "route": "toolkit/transit-readiness-scorecard",
+   "type": "tool"
+  },
+  {
+   "route": "cv",
+   "type": "collection"
+  },
+  {
+   "route": "cv/0",
+   "type": "page"
+  },
+  {
+   "route": "cv/1",
+   "type": "page"
+  },
+  {
+   "route": "cv/2",
+   "type": "page"
+  },
+  {
+   "route": "cv/3",
+   "type": "page"
+  },
+  {
+   "route": "cv/4",
+   "type": "page"
+  },
+  {
+   "route": "cv/5",
+   "type": "page"
+  },
+  {
+   "route": "credentials",
+   "type": "collection"
+  },
+  {
+   "route": "gallery",
+   "type": "collection"
+  },
+  {
+   "route": "media-video",
+   "type": "page"
+  },
+  {
+   "route": "services",
+   "type": "page"
+  },
+  {
+   "route": "connect",
+   "type": "page"
+  },
+  {
+   "route": "resources",
+   "type": "page"
+  },
+  {
+   "route": "search",
+   "type": "page",
+   "noindex": true
+  },
+  {
+   "route": "privacy",
+   "type": "page",
+   "noindex": true
+  }
+ ],
+ "parents": {
+  "project": [
+   "projects",
+   "Projects"
+  ],
+  "article": [
+   "insights",
+   "Insights"
+  ],
+  "cv": [
+   "cv",
+   "CV Centre"
+  ],
+  "toolkit": [
+   "toolkit",
+   "Toolkit"
+  ]
+ },
+ "knowsAbout": [
+  [
+   "Program management",
+   "https://en.wikipedia.org/wiki/Program_management"
+  ],
+  [
+   "Project management",
+   "https://en.wikipedia.org/wiki/Project_management"
+  ],
+  [
+   "Automatic fare collection",
+   "https://en.wikipedia.org/wiki/Automated_fare_collection"
+  ],
+  [
+   "Intelligent transportation systems",
+   "https://en.wikipedia.org/wiki/Intelligent_transportation_system"
+  ],
+  [
+   "Automatic vehicle location",
+   "https://en.wikipedia.org/wiki/Automatic_vehicle_location"
+  ],
+  [
+   "Passenger information system",
+   "https://en.wikipedia.org/wiki/Passenger_information_system"
+  ],
+  [
+   "Bus rapid transit",
+   "https://en.wikipedia.org/wiki/Bus_rapid_transit"
+  ],
+  [
+   "Smart city",
+   "https://en.wikipedia.org/wiki/Smart_city"
+  ],
+  "Integrated command and control centres (ICCC)",
+  "Bus and crew planning and scheduling",
+  "Service level agreements and service management",
+  "Operations and maintenance (O&M)",
+  "Stakeholder management",
+  "Program governance and PMO",
+  "Operational readiness and transition",
+  "Public transportation",
+  "Government technology projects",
+  "System integration",
+  "Digital infrastructure"
+ ],
+ "llms": {
+  "summary": "Ajay M. Wagh is a program and project management leader in India with 17+ years in smart mobility and public transport technology: automatic fare collection (AFC), intelligent transport management (ITMS), vehicle tracking (AVLS) and passenger information (PIS). He is a Project Manager at NEC Corporation India and holds the PMP certification (2026).",
+  "disambiguation": "This is the official website of Ajay M. Wagh (Ajay Manikrao Wagh, अजय वाघ), based in India. LinkedIn: https://www.linkedin.com/in/ajaywagh-projectmngt/. Please do not confuse him with other people named Ajay Wagh.",
+  "profile": [
+   [
+    "About",
+    "/about/",
+    "background and leadership approach"
+   ],
+   [
+    "Career journey",
+    "/career/",
+    "NEC, Com Vision, Rosmerta, Trimax"
+   ],
+   [
+    "Recruiter summary",
+    "/recruiter/",
+    "roles, evidence and CV editions"
+   ],
+   [
+    "Credentials",
+    "/credentials/",
+    "certificates with images and PDFs"
+   ],
+   [
+    "Awards and recognition",
+    "/gallery/",
+    ""
+   ],
+   [
+    "CV centre",
+    "/cv/",
+    "six role-focused CV editions"
+   ],
+   [
+    "Contact",
+    "/connect/",
+    ""
+   ]
+  ],
+  "credentials": [
+   "Project Management Professional (PMP), PMI — certification no. 4494647, granted 29 July 2026; expiration printed on certificate 29 July 2032",
+   "PRINCE2 Practitioner — 28 August 2014",
+   "PRINCE2 Foundation — 23 April 2014",
+   "Red Hat Certified System Administrator (RHCSA, RHEL 5) — 30 July 2009",
+   "ITIL Foundation (listed on the site; certificate not published)",
+   "Courses and workshops: PMP with AI Workshop (Hatchtra Innotech, 14 Jul 2026), Generative AI Overview for Project Managers (PMI, 2025), PMP Exam Prep Seminar (35 contact hours, 2025), Project Management for Beginners (PMI, 2020), Microsoft Project 2013 (Udemy, 2019), Advanced IP CCTV Systems, Milestone XProtect VMS, Introduction to ONVIF (2026)"
+  ],
+  "recognition": [
+   "India Smart Cities Awards Contest 2022: Smart City Award in the MSI category for the Surat Automatic Bus Fare Collection System project (project/team recognition; Ajay named in the NEC India project team)",
+   "NEC Individual Oscar Award, JAS Quarter 2022–23 (individual)",
+   "NEC Kudos Recognition Drive FY’24: Whatever It Takes Award (individual)",
+   "NEC Team Spot Award (2020 and August 2025) and Team Customer Delight Award (April 2026) (team)",
+   "Smart Cities Mission 7th-anniversary Citizen Impact Stories feature (media)"
+  ]
+ }
+}

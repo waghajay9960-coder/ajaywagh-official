@@ -1,0 +1,142 @@
+{
+ "home": {
+  "hash": "dd14ad6bb8097b5bc83a8af93efd572bcd5ab610efdebc1ec4b276883beb99f8",
+  "lastmod": "2026-12-09"
+ },
+ "about": {
+  "hash": "33748173a28677e0fec4d53e469a0ae820dd48c3fdc8f2fbd6b97a78da3134fd",
+  "lastmod": "2026-12-09"
+ },
+ "career": {
+  "hash": "81e16d427d8091a8235c32017c48106491970712877e317acdc8e01c71b78e65",
+  "lastmod": "2026-12-09"
+ },
+ "recruiter": {
+  "hash": "95fed1ccd34e4c3723d6bbe0f8edf288b538a8ad927dcba53e630bfd08b2ffa7",
+  "lastmod": "2026-12-09"
+ },
+ "projects": {
+  "hash": "bb2f85b2ecd282b643be51f1f27bbad2abe381288b9e1b5fdd4ca71ab3c943ba",
+  "lastmod": "2026-12-09"
+ },
+ "project/surat": {
+  "hash": "eed4c700d7bf22395caf2dc2bcc8008db5de32a6cb4ab5b838a4e3e4864bc56a",
+  "lastmod": "2026-12-09"
+ },
+ "project/upsrtc": {
+  "hash": "17a24dbf0bb77c9e554ff64d833b63c71ec4c7e357208b9651bdd94fbee00318",
+  "lastmod": "2026-12-09"
+ },
+ "project/msrtc": {
+  "hash": "0eacea66da7091ce1c16722289e97925e0c1742bb06e3df3496a3085a65d3b7c",
+  "lastmod": "2026-12-09"
+ },
+ "project/planning": {
+  "hash": "41c25286e7acba1d0faf610564cc0d5b424d3e8ccbda722b3b55158e5cc15da6",
+  "lastmod": "2026-12-09"
+ },
+ "impact": {
+  "hash": "d41d318509f1b28cea08a4b16a949c72e7e63777ec8aa16e163ac3b7015602e4",
+  "lastmod": "2026-12-09"
+ },
+ "insights": {
+  "hash": "14ec6e01ea5634f946bd39689bdd6922802ee1d0e3392ec444bed1941ff54cbd",
+  "lastmod": "2026-12-09"
+ },
+ "article/smart-city-playbook-2": {
+  "hash": "0016e1efa8bf7c6f5e079eec2dda060474e089861095e0acaa746dd7dd15b57b",
+  "lastmod": "2026-12-09"
+ },
+ "article/smart-city-playbook-1": {
+  "hash": "e32416e4d687fb0b07c74918d573ea5c1a199ff165a1331e69756dd68be77430",
+  "lastmod": "2026-12-09"
+ },
+ "article/government-meetings-collaboration": {
+  "hash": "4a6786cb75cda55b3067568fadeb482c7782ab58dc09eb8bebe48884d31cb07e",
+  "lastmod": "2026-12-09"
+ },
+ "article/leadership-team-delegation": {
+  "hash": "ea3ac2fee76e1e5c4de54ab27d7370bb8143a32239346e4e947c1b556376c527",
+  "lastmod": "2026-12-09"
+ },
+ "article/maya-and-buzzy-afc-adventure": {
+  "hash": "e55600e6ff78a18474ad1e865f0ef21864450fe3ccfbe71f498920962822f068",
+  "lastmod": "2026-12-09"
+ },
+ "article/mystery-of-misty-mountain-risk-management": {
+  "hash": "29b73a62076f90e1ebb523c2ad56bf7e1e4de8e27d61a70fe43dac04fecac767",
+  "lastmod": "2026-12-09"
+ },
+ "article/tara-and-the-talking-buses": {
+  "hash": "3de4a856aee966e81547fcb7c9968d723e79cfe90ca4e95dcb6b6a288ab702e9",
+  "lastmod": "2026-12-09"
+ },
+ "toolkit": {
+  "hash": "29a5b6826ddba0f6d86b460eeda1b1aea771157060cbd5ec38c0bc061a6238a3",
+  "lastmod": "2026-12-09"
+ },
+ "toolkit/transit-readiness-scorecard": {
+  "hash": "536f587ef5abecb80f922c8765bfac47ed273bd367b96db818c1a0c58282e83e",
+  "lastmod": "2026-12-09"
+ },
+ "cv": {
+  "hash": "b51ac66fdc01043a595ad9b7215a8b68a3ac5c340aa0a8ad55762f70267ec6b0",
+  "lastmod": "2026-12-09"
+ },
+ "cv/0": {
+  "hash": "25267885046ba46d44081d95f2c034658734c7596991d7268692b5001eec8a50",
+  "lastmod": "2026-12-09"
+ },
+ "cv/1": {
+  "hash": "b76545e6a2b7083babbe834bda23b7304ba4b0467e86111b2606dfd3782e8083",
+  "lastmod": "2026-12-09"
+ },
+ "cv/2": {
+  "hash": "ea4455071948f0029407effc03d03a9e2fb4752704b8d89e56d02fb95a2f64f4",
+  "lastmod": "2026-12-09"
+ },
+ "cv/3": {
+  "hash": "dc697440f7ff9f355d38d353ba9669564233a0519c83ac6ffe451958bd88ee45",
+  "lastmod": "2026-12-09"
+ },
+ "cv/4": {
+  "hash": "a2c781404ab4955db8a37705527854707dc295a974a4e41a6a6dcc6145a41c3c",
+  "lastmod": "2026-12-09"
+ },
+ "cv/5": {
+  "hash": "3c8c1fa33c1d2995ae859215e1ebbec8a9c5f60b6a026e182222d12fb453826b",
+  "lastmod": "2026-12-09"
+ },
+ "credentials": {
+  "hash": "8a8a873d9e30b3cab1c3a6bb4a800b7114b321443e0470b7e0b1ac72b3d11f24",
+  "lastmod": "2026-12-09"
+ },
+ "gallery": {
+  "hash": "ea763988089d159e8ede50e514416f08799d3089fec6ec5a98de694e8d1bbf60",
+  "lastmod": "2026-12-09"
+ },
+ "media-video": {
+  "hash": "6dd9c54574318be67eded76cb8eb4ea31ad7e5e0ab4be735c7e5df8598b49ec4",
+  "lastmod": "2026-12-09"
+ },
+ "services": {
+  "hash": "7bf7cfa16a5e8aab0fa7ae3a9f55079f16c872b85edaf63954262e9c55d0e681",
+  "lastmod": "2026-12-09"
+ },
+ "connect": {
+  "hash": "d2d762409307ef36f9a54c04f9241f36c9c55cb37a5da22d026fa53d11bb52c4",
+  "lastmod": "2026-12-09"
+ },
+ "resources": {
+  "hash": "c642b2bdbba65932652c7c7e1cf06fb463dc558cff4eb78fa1aff7c72f20dcc8",
+  "lastmod": "2026-12-09"
+ },
+ "search": {
+  "hash": "47689e179661592f09040a98c72c2b7f08e0873ad90ae148f48b05ac8a7e8c9a",
+  "lastmod": "2026-12-09"
+ },
+ "privacy": {
+  "hash": "2efb363f146730ced36f203d14404fa78b0cc6a08c3428b658de0f82b7a58fa7",
+  "lastmod": "2026-12-09"
+ }
+}

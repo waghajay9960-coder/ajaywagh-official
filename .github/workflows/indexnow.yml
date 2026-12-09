@@ -1,9 +1,9 @@
 name: Automatic IndexNow SEO
 
+# Runs on every push to main (waits until GitHub Pages serves the new sitemap), or manually.
+# The earlier workflow_run trigger on "pages build and deployment" was not observed to fire automatically.
 on:
-  workflow_run:
-    workflows: ["pages build and deployment"]
-    types: [completed]
+  push:
     branches: [main]
   workflow_dispatch:
 
@@ -17,9 +17,9 @@ concurrency:
 
 jobs:
   notify:
-    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository)
+    if: github.repository == 'waghajay9960-coder/ajaywagh-official'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
       - name: Submit changed public URLs to IndexNow
         env:
@@ -72,23 +72,35 @@ jobs:
               urls = sitemap(current)
               print('Manual submission: all sitemap URLs.')
           else:
-              run = event['workflow_run']
-              current = run['head_sha']
-              endpoint = (f"repos/{repo}/actions/workflows/{run['workflow_id']}/runs"
-                          '?branch=main&status=success&per_page=100')
-              history = json.loads(cmd('gh', 'api', endpoint))['workflow_runs']
-              previous = next((r for r in history if r['run_number'] < run['run_number']), None)
-              if previous is None:
-                  print('First deployment: run manual submission after custom domain and HTTPS are ready.')
+              current = event['after']
+              old_sha = event['before']
+              if set(old_sha) == {'0'}:
+                  print('New branch push: use the manual run to submit all URLs.')
                   raise SystemExit(0)
-              old_sha = previous['head_sha']
               new_urls = sitemap(current)
-              old_urls = sitemap(old_sha)
+              try:
+                  old_urls = sitemap(old_sha)
+              except subprocess.CalledProcessError:
+                  old_urls = set()
               changed = set(cmd('git', 'diff', '--name-only', '-z', old_sha, current).decode().split('\0'))
               urls = (new_urls ^ old_urls) | {u for u in new_urls | old_urls if page_path(u) in changed}
-              # Shared site code can alter every page; notify all public pages in that case.
-              if any(p in {'app.js', 'style.css'} or p.startswith(('assets/', 'media/')) for p in changed):
+              # Shared site code or data can alter every page; notify all public pages in that case.
+              if any(p in {'app.js', 'style.css', 'site-data.js'} or p.startswith(('assets/', 'media/')) for p in changed):
                   urls |= new_urls
+              # Only URLs that still exist can be fetched; removed URLs are notified too (search engines then see 404).
+              # Wait until GitHub Pages serves this commit's sitemap before notifying.
+              import time
+              expected = cmd('git', 'show', current + ':sitemap.xml').decode('utf-8').strip()
+              for attempt in range(30):
+                  try:
+                      if read_url(site + 'sitemap.xml?cb=' + current[:7]).decode('utf-8').strip() == expected:
+                          break
+                  except (OSError, urllib.error.URLError):
+                      pass
+                  time.sleep(20)
+              else:
+                  print('::warning::Live sitemap did not match this commit within 10 minutes; run the workflow manually later.')
+                  raise SystemExit(0)
               if not urls:
                   print('No changed public sitemap URLs. Nothing submitted.')
                   raise SystemExit(0)
