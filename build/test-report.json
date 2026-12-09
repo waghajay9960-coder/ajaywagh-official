@@ -1,7 +1,7 @@
 {
  "root": "/home/claude/repo",
  "pages": 35,
- "checks": 591,
+ "checks": 592,
  "failed": 0,
  "results": [
   {
@@ -2837,7 +2837,7 @@
   {
    "name": "llms.txt under 5 KB",
    "ok": true,
-   "detail": "3619"
+   "detail": "3760"
   },
   {
    "name": "llms.txt link resolves: https://ajaywagh.com/about/",
@@ -2866,6 +2866,11 @@
   },
   {
    "name": "llms.txt link resolves: https://ajaywagh.com/cv/",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "llms.txt link resolves: https://ajaywagh.com/documents/ajay-wagh-cv-project-director-delivery-head.pdf",
    "ok": true,
    "detail": ""
   },
