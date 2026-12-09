@@ -110,3 +110,18 @@ h1,h2,h3{letter-spacing:-.035em}h2{font-size:clamp(2.35rem,4.3vw,4.3rem);line-he
 .trd-promo{margin-bottom:22px}
 @media print{body.trd-printing #main>.article-header,body.trd-printing #main>.section>.wrap>*:not(.trd-result){display:none!important}.trd-result{display:block!important;border:0}.trd-share{display:none!important}.trd-credit{display:block!important;font-size:12px}.breadcrumbs{display:none!important}}
 .dark.card>.mono{background:#f3efe5!important;color:#252e25!important}
+
+/* ===== Contact page: digital business card (fix zero side padding, premium card) ===== */
+.grid.two>.card.dark{padding:36px 40px!important;border:1px solid rgba(225,189,128,.35)!important;border-top:3px solid #c9a15a!important;border-radius:14px!important;background:linear-gradient(160deg,#2b2a24 0%,#39362e 55%,#2f3a36 100%)!important;box-shadow:0 18px 48px rgba(16,24,20,.28)!important;color:#f3efe5;overflow:hidden;position:relative;align-self:start;min-height:0}
+.grid.two>.card.dark .eyebrow{color:#e1bd80}
+.grid.two>.card.dark>.mono{width:56px!important;height:56px!important;background:transparent!important;color:#e1bd80!important;border:1px solid #c9a15a!important;border-radius:50%;font-size:22px!important;margin:14px 0 4px;padding:0!important;letter-spacing:-.08em}
+.grid.two>.card.dark h2{color:#fffdf8;margin-bottom:6px}
+.grid.two>.card.dark>p{color:#d9d3c4;max-width:46ch}
+.grid.two>.card.dark>small{display:inline-block;margin-top:4px;padding:6px 12px;border:1px solid rgba(225,189,128,.4);border-radius:999px;color:#f3dbad;letter-spacing:.02em}
+.grid.two>.card.dark .actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 6px}
+.grid.two>.card.dark .actions .btn,.grid.two>.card.dark .actions button{margin:0;border-radius:8px}
+.grid.two>.card.dark .row{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:22px;padding-top:22px;border-top:1px solid rgba(225,189,128,.25);flex-wrap:wrap}
+.grid.two>.card.dark .row p{margin:0 0 6px;color:#fffdf8;font-size:1.02rem;word-break:break-word}
+.grid.two>.card.dark .row small{color:#c9c2b0}
+.grid.two>.card.dark .qr{width:132px;height:132px;padding:8px;background:#fff;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.25);flex:0 0 auto}
+@media (max-width:640px){.grid.two>.card.dark{padding:26px 22px!important}.grid.two>.card.dark h2{font-size:2rem!important}.grid.two>.card.dark .row{flex-direction:column;align-items:flex-start}}
