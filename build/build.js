@@ -128,7 +128,7 @@ function head(r, meta, lastmod) {
   const ogType = r.type === 'article' || r.type === 'storybook' ? 'article' : r.type === 'profile' ? 'profile' : 'website';
   const b = (r.type === 'article' || r.type === 'storybook') ? SEED.blogs.find(x => x.id === r.route.split('/')[1]) : null;
   const ogImg = b && b.image ? { u: BASE + '/media/' + b.image, w: 1200, h: b.coverHFull || 675 } : { u: BASE + '/social.png', w: 1200, h: 630 };
-  return `<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf7ef">` +
+  return `<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FFFFFF">` +
     `<title>${esc(meta.title)}</title><meta name="description" content="${esc(meta.description)}"><meta name="robots" content="${robots}"><link rel="canonical" href="${url}">` +
     `<meta name="author" content="Ajay M. Wagh"><meta property="og:site_name" content="Ajay M. Wagh | Official Website"><meta property="og:type" content="${ogType}"><meta property="og:title" content="${esc(meta.title)}"><meta property="og:description" content="${esc(meta.description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${ogImg.u}"><meta property="og:image:width" content="${ogImg.w}"><meta property="og:image:height" content="${ogImg.h}"><meta property="og:locale" content="en_IN">` +
     (b ? `<meta property="article:author" content="${BASE}/about/">${b.date ? `<meta property="article:published_time" content="${b.date}">` : ''}<meta property="article:modified_time" content="${lastmod}">` : '') +

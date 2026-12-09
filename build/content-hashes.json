@@ -1,58 +1,58 @@
 {
  "home": {
-  "hash": "dd14ad6bb8097b5bc83a8af93efd572bcd5ab610efdebc1ec4b276883beb99f8",
+  "hash": "682fb0a2c0d5980071200ec15ce4030dc2fe41d4de8c531671a8d337ea2b0b34",
   "lastmod": "2026-12-09"
  },
  "about": {
-  "hash": "33748173a28677e0fec4d53e469a0ae820dd48c3fdc8f2fbd6b97a78da3134fd",
+  "hash": "e43df685629a4cf600064f2e14bd884d930a73a85c5dcb7f345c645a073ab6c5",
   "lastmod": "2026-12-09"
  },
  "career": {
-  "hash": "81e16d427d8091a8235c32017c48106491970712877e317acdc8e01c71b78e65",
+  "hash": "3f1df6b3abe591cb87a0107c616cf77f827d6c25af294676e31f4f258f66d25d",
   "lastmod": "2026-12-09"
  },
  "recruiter": {
-  "hash": "32919d52279974e72cc1b01dd1c22fec945f03fd40bc53e393738985167127a0",
+  "hash": "14e90ea229ad37724cb80e2cd31d7bc4076e8ff70d4856bf92acb6e513b49fc0",
   "lastmod": "2026-12-09"
  },
  "projects": {
-  "hash": "bb2f85b2ecd282b643be51f1f27bbad2abe381288b9e1b5fdd4ca71ab3c943ba",
+  "hash": "4afd4172d99d602526240de1889a0f838be8929974dd4df58df26d634ef308c6",
   "lastmod": "2026-12-09"
  },
  "project/surat": {
-  "hash": "eed4c700d7bf22395caf2dc2bcc8008db5de32a6cb4ab5b838a4e3e4864bc56a",
+  "hash": "067812a95e18ff86569313a028b42fd31c50cf1c307c6dad266925865ff7d4a1",
   "lastmod": "2026-12-09"
  },
  "project/upsrtc": {
-  "hash": "17a24dbf0bb77c9e554ff64d833b63c71ec4c7e357208b9651bdd94fbee00318",
+  "hash": "d7aca9bd5562c721f699088f1c499b6257422806d63bc0dbee41c9e9b9af9f30",
   "lastmod": "2026-12-09"
  },
  "project/msrtc": {
-  "hash": "0eacea66da7091ce1c16722289e97925e0c1742bb06e3df3496a3085a65d3b7c",
+  "hash": "9206d45a9aa0747ba47002e80b1f49fb8f287c8670a30db3851047df13aa4943",
   "lastmod": "2026-12-09"
  },
  "project/planning": {
-  "hash": "41c25286e7acba1d0faf610564cc0d5b424d3e8ccbda722b3b55158e5cc15da6",
+  "hash": "45575b53a020d413a60a447e2da7462082a7e1dea0c5bc67d322a42f5d1d5a84",
   "lastmod": "2026-12-09"
  },
  "impact": {
-  "hash": "d41d318509f1b28cea08a4b16a949c72e7e63777ec8aa16e163ac3b7015602e4",
+  "hash": "d44c07a96a910cc1d9a254082a9078dd4567e5e40294138ed2106b60b6a826c7",
   "lastmod": "2026-12-09"
  },
  "insights": {
-  "hash": "14ec6e01ea5634f946bd39689bdd6922802ee1d0e3392ec444bed1941ff54cbd",
+  "hash": "32472703f030c6222f8e1d2c2606848ea6db85ab1f60377358791dda9015677d",
   "lastmod": "2026-12-09"
  },
  "article/smart-city-playbook-2": {
-  "hash": "0016e1efa8bf7c6f5e079eec2dda060474e089861095e0acaa746dd7dd15b57b",
+  "hash": "c5d5ef7913e10b1a8c3111c0e9b6100c32b23bbca2fe7d9d11f9c7dd81f6d48f",
   "lastmod": "2026-12-09"
  },
  "article/smart-city-playbook-1": {
-  "hash": "e32416e4d687fb0b07c74918d573ea5c1a199ff165a1331e69756dd68be77430",
+  "hash": "61c58dfddcba0cc688d588703c2bdd723c189c40d2d152bd9c6ea012e9eba805",
   "lastmod": "2026-12-09"
  },
  "article/government-meetings-collaboration": {
-  "hash": "4a6786cb75cda55b3067568fadeb482c7782ab58dc09eb8bebe48884d31cb07e",
+  "hash": "1e6dd77f74cb24e688b122d902c1077a611b1f845db88b4f3771adf99c1efb7c",
   "lastmod": "2026-12-09"
  },
  "article/leadership-team-delegation": {
@@ -84,27 +84,27 @@
   "lastmod": "2026-12-09"
  },
  "cv/0": {
-  "hash": "25267885046ba46d44081d95f2c034658734c7596991d7268692b5001eec8a50",
+  "hash": "dc87b6346b1b98589ec7254897600fdcc5cf902cf1f989fc419c6961975b4ac9",
   "lastmod": "2026-12-09"
  },
  "cv/1": {
-  "hash": "b76545e6a2b7083babbe834bda23b7304ba4b0467e86111b2606dfd3782e8083",
+  "hash": "95112652fc947734650cc07288699d769cd25aadef8debd718d1404adfca004a",
   "lastmod": "2026-12-09"
  },
  "cv/2": {
-  "hash": "ea4455071948f0029407effc03d03a9e2fb4752704b8d89e56d02fb95a2f64f4",
+  "hash": "3733b4b405d2a0ac8d2cf32f3ed62b6eb9b6a28b6ba36e2483648806ff8ad68e",
   "lastmod": "2026-12-09"
  },
  "cv/3": {
-  "hash": "dc697440f7ff9f355d38d353ba9669564233a0519c83ac6ffe451958bd88ee45",
+  "hash": "b2ef0ecbd0d0262762562a132d41a0f065ffc4b850a2f5c644441e3ae1975cf2",
   "lastmod": "2026-12-09"
  },
  "cv/4": {
-  "hash": "a2c781404ab4955db8a37705527854707dc295a974a4e41a6a6dcc6145a41c3c",
+  "hash": "491facc0b814f14c5480967efca913b3b33dd3e0298e4e3afaf932d7abc29cb9",
   "lastmod": "2026-12-09"
  },
  "cv/5": {
-  "hash": "3c8c1fa33c1d2995ae859215e1ebbec8a9c5f60b6a026e182222d12fb453826b",
+  "hash": "f4a31db073c5763dbbc6eb6d3732005cc64be65aeac833c201a0f23cebd3d7db",
   "lastmod": "2026-12-09"
  },
  "credentials": {
@@ -124,7 +124,7 @@
   "lastmod": "2026-12-09"
  },
  "connect": {
-  "hash": "d2d762409307ef36f9a54c04f9241f36c9c55cb37a5da22d026fa53d11bb52c4",
+  "hash": "11c87bf93d388b930df09c9fe3d9c8de7cc3df6b7e44648056f5907a31edbd24",
   "lastmod": "2026-12-09"
  },
  "resources": {
