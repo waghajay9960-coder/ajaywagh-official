@@ -1,7 +1,7 @@
 {
  "root": "/home/claude/repo",
  "pages": 35,
- "checks": 586,
+ "checks": 591,
  "failed": 0,
  "results": [
   {
@@ -2645,7 +2645,7 @@
    "detail": ""
   },
   {
-   "name": "image sitemap file exists: https://ajaywagh.com/media/nec-surat-afcs-announcement-thumb.webp",
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/award-isac.webp",
    "ok": true,
    "detail": ""
   },
@@ -2655,7 +2655,27 @@
    "detail": ""
   },
   {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/award-delight.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/award-spot-2025.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/award-kudos-2024.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/award-spot-2020.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/certificates/thumbs/award-citizen.webp",
    "ok": true,
    "detail": ""
   },
@@ -2676,6 +2696,11 @@
   },
   {
    "name": "image sitemap file exists: https://ajaywagh.com/media/smart-cities-conclave-team-thumb.webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "image sitemap file exists: https://ajaywagh.com/media/nec-surat-afcs-announcement-thumb.webp",
    "ok": true,
    "detail": ""
   },
