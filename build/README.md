@@ -37,3 +37,9 @@ node build/test.js     # 580+ static checks; exits non-zero on failure
 ## Analytics
 
 GA4 and Microsoft Clarity load only after the visitor opts in, only on `https://ajaywagh.com`, and never during the build or in automated browsers (`navigator.webdriver`).
+
+## Edition 03 design layer (Dec 2026)
+
+* Palette, type and components live in the last blocks of `style.css` ("EDITION 03"): ink navy `#0F1C2B`, ivory `#F7F3EC`, champagne gold `#C9A66B` (text-safe `#80602F` on ivory). Fonts are self-hosted in `fonts/` (Newsreader, IBM Plex Sans, IBM Plex Mono; SIL OFL).
+* Navigation, credential strip, architecture figures and date formatting are added by the "Edition 03" block at the end of `app.js`; the header and footer markup is in `build/shell.html`.
+* Downloadable briefs in `documents/` are generated from the built site: serve the repo root on port 8766, then run `node build/briefs.js` (needs Playwright) and `python3 build/pdfmeta.py` (needs pypdf).

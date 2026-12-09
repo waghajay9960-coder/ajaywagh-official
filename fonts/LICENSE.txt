@@ -1,0 +1,4 @@
+Fonts in this folder are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+- Newsreader — Copyright 2020 The Newsreader Project Authors (https://github.com/productiontype/Newsreader)
+- IBM Plex Sans and IBM Plex Mono — Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+Icons in the site are adapted from Lucide (ISC License, https://lucide.dev) and Simple Icons (CC0 1.0).
