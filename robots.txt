@@ -1,4 +1,41 @@
+# robots.txt for https://ajaywagh.com
+# A crawler follows only the most specific group that names it, so each
+# group below repeats the same rules: crawl everything except /build/.
+# /search/ is deliberately NOT disallowed: the page is noindex, and a
+# crawler must be able to fetch it to see that tag.
+
+# Default: every crawler may crawl the public site
 User-agent: *
+Allow: /
+Disallow: /build/
+
+# Search engines (Bing's index also powers Copilot answers)
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /build/
+
+# AI search and answer crawlers (needed to appear and be cited in AI answers)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /build/
+
+# AI training crawlers. Allowed by choice. To opt out of model training,
+# change "Allow: /" to "Disallow: /" in this group only. This does not
+# affect search or AI-answer visibility.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
 Allow: /
 Disallow: /build/
 
