@@ -51,6 +51,14 @@ for (const [, u] of ism.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)) check(`ima
 // robots, llms, feed, domain files
 const robots = fs.readFileSync(path.join(ROOT, 'robots.txt'), 'utf8');
 check('robots.txt allows crawling and lists sitemaps', /Allow: \//.test(robots) && /Sitemap: https:\/\/ajaywagh.com\/sitemap.xml/.test(robots));
+{ // every named crawler group may crawl the site root, and /search/ stays crawlable so its noindex is seen
+  const groups = robots.split(/\n\s*\n/).filter(g => /User-agent:/i.test(g));
+  for (const ua of ['*', 'Googlebot', 'Bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'PerplexityBot', 'GPTBot', 'ClaudeBot', 'Google-Extended']) {
+    const g = groups.find(x => x.split('\n').some(l => l.trim().toLowerCase() === ('user-agent: ' + ua).toLowerCase()));
+    check(`robots.txt names ${ua} and allows /`, !!g && /^Allow: \/$/m.test(g) && !/^Disallow: \/\s*$/m.test(g));
+  }
+  check('robots.txt does not block /search/', !/^Disallow: \/search/m.test(robots));
+}
 for (const f of ['CNAME', 'llms.txt', 'llms-full.txt', 'feed.xml', '404.html', '.nojekyll', 'site-data.js', 'app.js', 'style.css']) check(`file present: ${f}`, fs.existsSync(path.join(ROOT, f)));
 check('CNAME is ajaywagh.com', fs.readFileSync(path.join(ROOT, 'CNAME'), 'utf8').trim() === 'ajaywagh.com');
 check('IndexNow key file present', fs.readdirSync(ROOT).some(f => /^[0-9a-f]{32}\.txt$/.test(f)));

@@ -1,7 +1,7 @@
 {
  "root": "/home/claude/repo",
  "pages": 35,
- "checks": 593,
+ "checks": 604,
  "failed": 0,
  "results": [
   {
@@ -2781,6 +2781,61 @@
   },
   {
    "name": "robots.txt allows crawling and lists sitemaps",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt names * and allows /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt names Googlebot and allows /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt names Bingbot and allows /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt names OAI-SearchBot and allows /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt names ChatGPT-User and allows /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt names Claude-SearchBot and allows /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt names PerplexityBot and allows /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt names GPTBot and allows /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt names ClaudeBot and allows /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt names Google-Extended and allows /",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "robots.txt does not block /search/",
    "ok": true,
    "detail": ""
   },

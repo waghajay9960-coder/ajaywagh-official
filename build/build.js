@@ -87,6 +87,11 @@ function person() {
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'Dr. Babasaheb Ambedkar Marathwada University' },
     nationality: { '@type': 'Country', name: 'India' },
     sameAs: ['https://www.linkedin.com/in/ajaywagh-projectmngt/', 'https://github.com/waghajay9960-coder'],
+    award: [
+      'NEC Individual Oscar Award (JAS Quarter 2022–23), NEC Corporation India',
+      'Whatever It Takes Award (FY 2024), NEC Kudos Recognition Drive',
+      'India Smart Cities Awards Contest 2022, Smart City Award (Surat AFCS project, team recognition)'
+    ],
     knowsAbout: cfg.knowsAbout.map(k => typeof k === 'string' ? k : { '@type': 'Thing', name: k[0], sameAs: k[1] }),
     hasCredential: creds
   };
